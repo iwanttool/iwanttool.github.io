@@ -29,7 +29,7 @@ document.documentElement.setAttribute("data-theme",theme);
 window.IWT.country=function(){return country};window.IWT.lang=function(){return lang};
 window.IWT.t=function(k){return (window.IWT_I18N[lang]&&window.IWT_I18N[lang][k])||window.IWT_I18N.en[k]||k};
 function applyLang(){document.documentElement.lang=lang;
- $$("[data-i18n]").forEach(function(el){el.innerHTML=window.IWT.t(el.getAttribute("data-i18n"))});
+ $$("[data-i18n]").forEach(function(el){var k=el.getAttribute("data-i18n"),v=window.IWT.t(k);if(v&&v!==k)el.innerHTML=v});
  $$("[data-i18n-ph]").forEach(function(el){el.placeholder=window.IWT.t(el.getAttribute("data-i18n-ph"))});
  var ls=$("#langSel");if(ls)ls.value=lang;var cs=$("#countrySel");if(cs)cs.value=country;
  var rn=$("#readyCountry");if(rn)rn.textContent=COUNTRIES[country].name;
