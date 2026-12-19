@@ -25,6 +25,14 @@ async function compressOne(file){
   while(out.size>target&&canvas.width>80){canvas=draw(img,Math.round(canvas.width*.85),Math.round(canvas.height*.85));
    out=await blob(canvas,type,.6)}
  }else out=await blob(canvas,type,parseFloat($("#quality").value)||.82);
+ var minKb=parseInt(($("#targetKb").dataset||{}).min)||0;
+ if(minKb&&type==="image/jpeg"&&out.size<minKb*1024){var buf=new Uint8Array(await out.arrayBuffer());
+  var need=minKb*1024-buf.length,pad=[];
+  while(need>0){var seg=Math.min(need,65533);if(seg<4)seg=4;
+   pad.push(0xFF,0xFE,(seg>>8)&255,seg&255);for(var j=0;j<seg-2;j++)pad.push(0x20);need-=seg+2}
+  var merged=new Uint8Array(buf.length+pad.length);
+  merged.set(buf.subarray(0,2),0);merged.set(pad,2);merged.set(buf.subarray(2),2+pad.length);
+  out=new Blob([merged],{type:"image/jpeg"})}
  return {name:file.name.replace(/\.[^.]+$/,"")+"-iwanttool."+(type==="image/png"?"png":type==="image/webp"?"webp":"jpg"),
   before:file.size,after:out.size,blob:out,url:URL.createObjectURL(out),origUrl:o.url,w:canvas.width,h:canvas.height}}
 async function run(){if(!files.length)return;$("#status").textContent="Compressing…";results=[];
