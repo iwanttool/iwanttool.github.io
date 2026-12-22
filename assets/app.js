@@ -23,12 +23,20 @@ function detect(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZ
 var country=store.get("country",null),auto=false;
 if(!country||!COUNTRIES[country]){country=detect();auto=true}
 var lang=store.get("lang",null)||COUNTRIES[country].lang;
-if(!window.IWT_I18N[lang])lang="en";
+if(["en","bn","hi","id","pt","es","vi"].indexOf(lang)<0)lang="en";
 var theme=store.get("theme",null)||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
 document.documentElement.setAttribute("data-theme",theme);
 window.IWT.country=function(){return country};window.IWT.lang=function(){return lang};
 window.IWT.t=function(k){return (window.IWT_I18N[lang]&&window.IWT_I18N[lang][k])||window.IWT_I18N.en[k]||k};
+var loadingLang={};
+function ensureLang(l,cb){if(l==="en"||window.IWT_I18N[l]){if(cb)cb();return}
+ if(loadingLang[l]){loadingLang[l].push(cb);return}loadingLang[l]=[cb];
+ var sc=document.createElement("script");var base=document.body?document.body.getAttribute("data-base")||"":"";
+ sc.src=base+"assets/i18n-"+l+".js?v=9";sc.onload=sc.onerror=function(){var q=loadingLang[l]||[];delete loadingLang[l];q.forEach(function(f){if(f)f()})};
+ document.head.appendChild(sc)}
+window.IWT.ensureLang=ensureLang;
 function applyLang(){document.documentElement.lang=lang;
+ if(lang!=="en"&&!window.IWT_I18N[lang])ensureLang(lang,function(){if(window.IWT_I18N[lang])applyLang()});
  $$("[data-i18n]").forEach(function(el){var k=el.getAttribute("data-i18n"),v=window.IWT.t(k);if(v&&v!==k)el.innerHTML=v});
  $$("[data-i18n-ph]").forEach(function(el){el.placeholder=window.IWT.t(el.getAttribute("data-i18n-ph"))});
  var ls=$("#langSel");if(ls)ls.value=lang;var cs=$("#countrySel");if(cs)cs.value=country;
@@ -85,9 +93,18 @@ document.addEventListener("DOMContentLoaded",function(){
   stars.forEach(function(s,i){s.onclick=function(){rating=i+1;stars.forEach(function(x,j){x.classList.toggle("on",j<rating)})}});
   $("#fbClose").onclick=function(){fb.classList.remove("open")};
   document.addEventListener("keydown",function(e){if(e.key==="Escape")fb.classList.remove("open")});
-  $("#fbSend").onclick=function(){var list=store.get("feedback",[]);list.push({rating:rating,text:$("#fbText").value,page:location.pathname,at:new Date().toISOString()});store.set("feedback",list);
-   $("#fbBody").innerHTML="<p><strong>"+window.IWT.t("thanks")+"</strong></p><p class='privacy'>"+window.IWT.t("notSent")+"</p>"};
-  var rep=$("#reportBtn");if(rep)rep.onclick=function(){fb.classList.add("open");$("#fbText").focus()}}
+  var typeSel=document.createElement("select");typeSel.id="fbType";typeSel.setAttribute("aria-label","Feedback type");
+  ["Feedback","Problem / complaint","Tool not working","Wrong result","Suggestion"].forEach(function(v){var o=document.createElement("option");o.value=v;o.textContent=v;typeSel.appendChild(o)});
+  var fbText=$("#fbText");fbText.parentNode.insertBefore(typeSel,fbText);
+  $("#fbSend").onclick=function(){var btn=this;btn.disabled=true;btn.textContent=window.IWT.t("fbSending");
+   var payload={rating:rating?rating+" / 5":"not rated",type:typeSel.value,comment:fbText.value,tool:document.title,page:location.href,_subject:"IWantTool feedback: "+typeSel.value+" ("+(rating?rating+"/5":"no rating")+")"};
+   var list=store.get("feedback",[]);list.push({rating:rating,type:typeSel.value,text:fbText.value,page:location.pathname,at:new Date().toISOString()});store.set("feedback",list);
+   fetch("https://formsubmit.co/ajax/sakibhossenfv@gmail.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload)})
+   .then(function(r){return r.json()}).then(function(d){
+     if(d&&(d.success===true||d.success==="true")){$("#fbBody").innerHTML="<p><strong>"+window.IWT.t("thanks")+"</strong></p><p class='privacy'>"+window.IWT.t("fbSent")+"</p>"}
+     else{btn.disabled=false;btn.textContent=window.IWT.t("send");var p=document.createElement("p");p.className="privacy";p.textContent=window.IWT.t("fbFailed");$("#fbBody").appendChild(p)}})
+   .catch(function(){btn.disabled=false;btn.textContent=window.IWT.t("send");var p=document.createElement("p");p.className="privacy";p.textContent=window.IWT.t("fbFailed");$("#fbBody").appendChild(p)})};
+  var rep=$("#reportBtn");if(rep)rep.onclick=function(){typeSel.value="Problem / complaint";fb.classList.add("open");$("#fbText").focus()}}
  applyLang();
 });
 })();
