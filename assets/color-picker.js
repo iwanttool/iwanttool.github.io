@@ -26,5 +26,39 @@ $("#hex").addEventListener("change",function(){var v=$("#hex").value.trim();
  else $("#status").textContent="Enter a HEX code like #16a34a."});
 $("#copy").onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText($("#hex").value.toUpperCase());
  $("#status").textContent="Copied "+$("#hex").value.toUpperCase()+".";window.IWT.done()};
+
+var cur={hex:"#16a34a",rgb:{r:22,g:163,b:74},hs:{h:142,s:76,l:36}};
+var _show=show;show=function(hex){_show(hex);var rgb=hexToRgb(hex);cur={hex:hex.toLowerCase(),rgb:rgb,hs:hsl(rgb.r,rgb.g,rgb.b)}};
+function copyText(t){if(navigator.clipboard)navigator.clipboard.writeText(t);$("#status").textContent="Copied "+t+".";window.IWT.done()}
+var cr=$("#copyRgb"),ch=$("#copyHsl");
+if(cr)cr.onclick=function(){copyText("rgb("+cur.rgb.r+", "+cur.rgb.g+", "+cur.rgb.b+")")};
+if(ch)ch.onclick=function(){copyText("hsl("+cur.hs.h+", "+cur.hs.s+"%, "+cur.hs.l+"%)")};
+var imgInput=$("#cpImgFile"),canvas=$("#cpCanvas");
+if(imgInput&&canvas){
+ var ctx=canvas.getContext("2d",{willReadFrequently:true});
+ function loadImg(f){var url=URL.createObjectURL(f),im=new Image();
+  im.onload=function(){var scale=Math.min(1,1600/Math.max(im.naturalWidth,im.naturalHeight));
+   canvas.width=Math.max(1,Math.round(im.naturalWidth*scale));
+   canvas.height=Math.max(1,Math.round(im.naturalHeight*scale));
+   ctx.drawImage(im,0,0,canvas.width,canvas.height);
+   canvas.style.display="block";
+   $("#status").textContent="Image loaded. Tap or click anywhere on it to pick that color.";
+   URL.revokeObjectURL(url)};
+  im.onerror=function(){$("#status").textContent="This image could not be opened."};
+  im.src=url}
+ imgInput.onchange=function(){if(imgInput.files[0])loadImg(imgInput.files[0])};
+ var drop=$("#cpImgDrop");
+ if(drop){drop.onclick=function(){imgInput.click()};
+  ["dragover","dragleave","drop"].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();
+   drop.classList.toggle("drag",ev==="dragover");
+   if(ev==="drop"&&e.dataTransfer.files[0])loadImg(e.dataTransfer.files[0])})})}
+ canvas.addEventListener("click",function(e){var r=canvas.getBoundingClientRect();
+  var x=Math.floor((e.clientX-r.left)*canvas.width/r.width);
+  var y=Math.floor((e.clientY-r.top)*canvas.height/r.height);
+  x=Math.max(0,Math.min(canvas.width-1,x));y=Math.max(0,Math.min(canvas.height-1,y));
+  var d=ctx.getImageData(x,y,1,1).data;
+  show(rgbToHex(d[0],d[1],d[2]));
+  $("#status").textContent="Picked "+rgbToHex(d[0],d[1],d[2]).toUpperCase()+" from your image."});
+}
 show("#16a34a");
 })();

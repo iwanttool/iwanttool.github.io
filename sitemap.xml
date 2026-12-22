@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://iwanttool.com/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://iwanttool.com/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://iwanttool.com/pdf-compress/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://iwanttool.com/image-compress/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://iwanttool.com/qr-generator/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://iwanttool.com/password-generator/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://iwanttool.com/merge-pdf/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://iwanttool.com/jpg-to-pdf/</loc><lastmod>2026-12-18</lastmod></url>
-<url><loc>https://iwanttool.com/image-resize/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://iwanttool.com/image-resize/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://iwanttool.com/word-counter/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://iwanttool.com/age-calculator/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://iwanttool.com/emi-calculator/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://iwanttool.com/bmi-calculator/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://iwanttool.com/percentage-calculator/</loc><lastmod>2026-12-18</lastmod></url>
-<url><loc>https://iwanttool.com/image-converter/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://iwanttool.com/image-converter/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://iwanttool.com/case-converter/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://iwanttool.com/split-pdf/</loc><lastmod>2026-12-18</lastmod></url>
-<url><loc>https://iwanttool.com/color-picker/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://iwanttool.com/color-picker/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://iwanttool.com/about/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://iwanttool.com/contact/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://iwanttool.com/privacy/</loc><lastmod>2026-12-18</lastmod></url>
@@ -40,4 +40,11 @@
 <url><loc>https://iwanttool.com/guides/india/ibps-photo-signature-size/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://iwanttool.com/guides/india/pan-card-photo-size/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://iwanttool.com/guides/indonesia/cpns-photo-size/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://iwanttool.com/image-converter/webp-to-jpg/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://iwanttool.com/image-converter/jpg-to-webp/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://iwanttool.com/image-converter/png-to-jpg/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://iwanttool.com/image-converter/jpg-to-png/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://iwanttool.com/image-converter/png-to-webp/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://iwanttool.com/image-converter/webp-to-png/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://iwanttool.com/color-picker-from-image/</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>
