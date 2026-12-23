@@ -68,3 +68,5 @@ footer{border-top:1px solid var(--border);margin-top:44px;padding:30px 0;color:v
 .related-links a{display:inline-block;border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:10px 16px;font-weight:650;min-height:44px}
 .related-links a:hover{border-color:#86efac}
 .source-note{border-left:4px solid var(--green);background:var(--muted);border-radius:0 12px 12px 0;padding:14px 18px;color:var(--sub)}
+
+section p,section li,details p{overflow-wrap:anywhere}
