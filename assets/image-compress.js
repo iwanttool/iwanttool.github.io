@@ -41,7 +41,7 @@ async function run(){if(!files.length)return;$("#status").textContent="Compressi
  results.forEach(function(r,i){html+="<tr><td>"+r.name+"<br><small>"+r.w+"×"+r.h+"</small></td><td>"+window.IWT.fmt(r.before)+"</td><td><strong>"+window.IWT.fmt(r.after)+"</strong></td><td><a class='btn' download='"+r.name+"' href='"+r.url+"'>Download</a></td></tr>"});
  html+="</table>";
  if(results.length===1){var r=results[0];
-  html+="<div class='compare'><img src='"+r.origUrl+"' alt='Before'><div class='after' id='afterBox' style='width:50%'><img src='"+r.url+"' alt='After'></div></div><input type='range' id='cmp' min='0' max='100' value='50' aria-label='Before after comparison'><p class='privacy'>Slide to compare before / after.</p>";
+  html+="<div class='compare'><img src='"+r.origUrl+"' alt='Original image before compression'><div class='after' id='afterBox' style='width:50%'><img src='"+r.url+"' alt='Compressed image after compression'></div></div><input type='range' id='cmp' min='0' max='100' value='50' aria-label='Before after comparison'><p class='privacy'>Slide to compare before / after.</p>";
   html+="<p class='privacy'>Next step: JPG to PDF is coming soon, so this file cannot be carried there yet. Download it for now.</p>"}
  if(results.length>1)html+="<p><button class='btn secondary' id='dlAll'>Download all</button></p>";
  $("#result").innerHTML=html;$("#status").textContent="Done.";
