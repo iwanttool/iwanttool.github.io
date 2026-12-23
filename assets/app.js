@@ -7,13 +7,13 @@ done:function(){setTimeout(function(){var f=$("#feedback");if(f)f.classList.add(
 var COUNTRIES={BD:{name:"Bangladesh",lang:"bn"},IN:{name:"India",lang:"hi"},ID:{name:"Indonesia",lang:"id"},BR:{name:"Brazil",lang:"pt"},MX:{name:"Mexico",lang:"es"},VN:{name:"Vietnam",lang:"vi"},GLOBAL:{name:"United States / Global",lang:"en"}};
 window.IWT.COUNTRIES=COUNTRIES;
 var PRESETS={
-BD:[{id:"bd-photo",label:"Teletalk / Govt job photo",size:"300×300 px · max 100 KB",tool:"image-compress",kb:100,w:300,h:300},{id:"bd-sign",label:"Teletalk signature",size:"300×80 px · max 60 KB",tool:"image-compress",kb:60,w:300,h:80},{id:"bd-nid",label:"NID / Passport photo",size:"45×55 mm",tool:"image-compress",kb:100,w:531,h:650},{id:"bd-pdf",label:"Form PDF",size:"max 100 KB",tool:"pdf-compress",kb:100}],
-IN:[{id:"in-pass",label:"Passport photo",size:"35×45 mm · 413×531 px",tool:"image-compress",kb:50,w:413,h:531},{id:"in-ibps",label:"IBPS / Bank exam photo",size:"200×230 px · 20–50 KB",tool:"image-compress",kb:50,w:200,h:230},{id:"in-sign",label:"Signature",size:"140×60 px · 10–20 KB",tool:"image-compress",kb:20,w:140,h:60},{id:"in-pan",label:"PAN photo",size:"max 20 KB",tool:"image-compress",kb:20}],
-ID:[{id:"id-34",label:"Pas foto 3×4 cm",size:"354×472 px · max 200 KB · red/blue background",tool:"image-compress",kb:200,w:354,h:472},{id:"id-46",label:"Pas foto 4×6 cm",size:"472×709 px · max 200 KB",tool:"image-compress",kb:200,w:472,h:709},{id:"id-cpns",label:"CPNS document PDF",size:"max 800 KB",tool:"pdf-compress",kb:800}],
-BR:[{id:"g20",label:"Photo",size:"max 20 KB",tool:"image-compress",kb:20,generic:1},{id:"g50",label:"Photo",size:"max 50 KB",tool:"image-compress",kb:50,generic:1},{id:"gpdf",label:"Form PDF",size:"max 100 KB",tool:"pdf-compress",kb:100,generic:1}],
-MX:[{id:"g20",label:"Photo",size:"max 20 KB",tool:"image-compress",kb:20,generic:1},{id:"g50",label:"Photo",size:"max 50 KB",tool:"image-compress",kb:50,generic:1},{id:"gpdf",label:"Form PDF",size:"max 100 KB",tool:"pdf-compress",kb:100,generic:1}],
-VN:[{id:"g20",label:"Photo",size:"max 20 KB",tool:"image-compress",kb:20,generic:1},{id:"g50",label:"Photo",size:"max 50 KB",tool:"image-compress",kb:50,generic:1},{id:"gpdf",label:"Form PDF",size:"max 100 KB",tool:"pdf-compress",kb:100,generic:1}],
-GLOBAL:[{id:"us-pass",label:"US passport photo",size:"2×2 in · 600×600 px",tool:"image-compress",kb:240,w:600,h:600},{id:"g20",label:"Photo",size:"max 20 KB",tool:"image-compress",kb:20,generic:1},{id:"gpdf",label:"Form PDF",size:"max 100 KB",tool:"pdf-compress",kb:100,generic:1}]};
+BD:[{id:"bd-photo",badge:"100 KB",icon:"idcard",label:"Teletalk / Govt job photo",size:"300×300 px · max 100 KB",tool:"image-compress",kb:100,w:300,h:300},{id:"bd-sign",badge:"60 KB",icon:"sign",label:"Teletalk signature",size:"300×80 px · max 60 KB",tool:"image-compress",kb:60,w:300,h:80},{id:"bd-nid",badge:"45×55 mm",icon:"image",label:"NID / Passport photo",size:"45×55 mm · 531×650 px at 300 dpi",detailKey:"prd_bd_nid",tool:"image-compress",kb:100,w:531,h:650},{id:"bd-pdf",badge:"100 KB",icon:"doc",label:"Form PDF",size:"Certificates & documents · 100 KB",detailKey:"prd_bd_pdf",tool:"pdf-compress",kb:100}],
+IN:[{id:"in-pass",badge:"35×45 mm",icon:"image",label:"Passport photo",size:"35×45 mm · 413×531 px",tool:"image-compress",kb:50,w:413,h:531},{id:"in-ibps",badge:"50 KB",icon:"idcard",label:"IBPS / Bank exam photo",size:"200×230 px · 20–50 KB",tool:"image-compress",kb:50,w:200,h:230},{id:"in-sign",badge:"20 KB",icon:"sign",label:"Signature",size:"140×60 px · 10–20 KB",tool:"image-compress",kb:20,w:140,h:60},{id:"in-pan",badge:"20 KB",icon:"idcard",label:"PAN photo",size:"max 20 KB",tool:"image-compress",kb:20}],
+ID:[{id:"id-34",badge:"200 KB",icon:"image",label:"Pas foto 3×4 cm",size:"354×472 px · max 200 KB · red/blue background",tool:"image-compress",kb:200,w:354,h:472},{id:"id-46",badge:"200 KB",icon:"image",label:"Pas foto 4×6 cm",size:"472×709 px · max 200 KB",tool:"image-compress",kb:200,w:472,h:709},{id:"id-cpns",badge:"800 KB",icon:"doc",label:"CPNS document PDF",size:"max 800 KB",tool:"pdf-compress",kb:800}],
+BR:[{id:"g20",badge:"20 KB",icon:"image",label:"Photo",size:"max 20 KB",tool:"image-compress",kb:20,generic:1},{id:"g50",badge:"50 KB",icon:"image",label:"Photo",size:"max 50 KB",tool:"image-compress",kb:50,generic:1},{id:"gpdf",badge:"100 KB",icon:"doc",label:"Form PDF",size:"max 100 KB",tool:"pdf-compress",kb:100,generic:1}],
+MX:[{id:"g20",badge:"20 KB",icon:"image",label:"Photo",size:"max 20 KB",tool:"image-compress",kb:20,generic:1},{id:"g50",badge:"50 KB",icon:"image",label:"Photo",size:"max 50 KB",tool:"image-compress",kb:50,generic:1},{id:"gpdf",badge:"100 KB",icon:"doc",label:"Form PDF",size:"max 100 KB",tool:"pdf-compress",kb:100,generic:1}],
+VN:[{id:"g20",badge:"20 KB",icon:"image",label:"Photo",size:"max 20 KB",tool:"image-compress",kb:20,generic:1},{id:"g50",badge:"50 KB",icon:"image",label:"Photo",size:"max 50 KB",tool:"image-compress",kb:50,generic:1},{id:"gpdf",badge:"100 KB",icon:"doc",label:"Form PDF",size:"max 100 KB",tool:"pdf-compress",kb:100,generic:1}],
+GLOBAL:[{id:"us-pass",badge:"2×2 in",icon:"image",label:"US passport photo",size:"2×2 in · 600×600 px",tool:"image-compress",kb:240,w:600,h:600},{id:"g20",badge:"20 KB",icon:"image",label:"Photo",size:"max 20 KB",tool:"image-compress",kb:20,generic:1},{id:"gpdf",badge:"100 KB",icon:"doc",label:"Form PDF",size:"max 100 KB",tool:"pdf-compress",kb:100,generic:1}]};
 window.IWT.PRESETS=PRESETS;
 function detect(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
  if(tz==="Asia/Dhaka")return"BD";if(tz==="Asia/Kolkata"||tz==="Asia/Calcutta")return"IN";
@@ -32,7 +32,7 @@ var loadingLang={};
 function ensureLang(l,cb){if(l==="en"||window.IWT_I18N[l]){if(cb)cb();return}
  if(loadingLang[l]){loadingLang[l].push(cb);return}loadingLang[l]=[cb];
  var sc=document.createElement("script");var base=document.body?document.body.getAttribute("data-base")||"":"";
- sc.src=base+"assets/i18n-"+l+".js?v=13";sc.onload=sc.onerror=function(){var q=loadingLang[l]||[];delete loadingLang[l];q.forEach(function(f){if(f)f()})};
+ sc.src=base+"assets/i18n-"+l+".js?v=14";sc.onload=sc.onerror=function(){var q=loadingLang[l]||[];delete loadingLang[l];q.forEach(function(f){if(f)f()})};
  document.head.appendChild(sc)}
 window.IWT.ensureLang=ensureLang;
 function applyLang(){document.documentElement.lang=lang;
@@ -43,10 +43,21 @@ function applyLang(){document.documentElement.lang=lang;
  var rn=$("#readyCountry");if(rn)rn.textContent=COUNTRIES[country].name;
  var an=$("#autoNote");if(an)an.textContent=(auto?window.IWT.t("auto")+" · ":"")+window.IWT.t("changeCountry");
  renderPresets();renderYourTools();}
+var PRESET_ICONS={
+idcard:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 17c.6-1.6 1.7-2.4 3-2.4s2.4.8 3 2.4M15 9h4M15 13h4"/></svg>',
+sign:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 11h10M4 16h13"/></svg>',
+image:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="m5 18 5-5 3 3 3-3 3 3"/></svg>',
+doc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>'};
 function renderPresets(){var box=$("#presets");if(!box)return;box.innerHTML="";
- (PRESETS[country]||PRESETS.GLOBAL).forEach(function(p){var b=document.createElement("button");b.className="card preset";
-  b.innerHTML="<h3></h3><p class='size'></p>"+(p.generic?"<span class='tag'>"+window.IWT.t("generic")+"</span>":"");
-  b.querySelector("h3").textContent=p.label;b.querySelector(".size").textContent=p.size;
+ (PRESETS[country]||PRESETS.GLOBAL).forEach(function(p){var b=document.createElement("button");b.className="preset-row";
+  var label=window.IWT.t("pr_"+p.id.replace(/-/g,"_"));if(label.indexOf("pr_")===0)label=p.label;
+  var detail=p.detailKey?window.IWT.t(p.detailKey):p.size.replace(/\bmax\b/g,window.IWT.t("pr_max"));
+  b.innerHTML="<span class='preset-ic'>"+(PRESET_ICONS[p.icon]||PRESET_ICONS.image)+"</span><span class='preset-main'><span class='preset-name'></span><span class='preset-detail'></span></span>"+
+   (p.generic?"<span class='tag'>"+window.IWT.t("generic")+"</span>":"")+
+   "<span class='preset-badge'></span><span class='preset-arrow' aria-hidden='true'>→</span>";
+  b.querySelector(".preset-name").textContent=label;
+  b.querySelector(".preset-detail").textContent=detail;
+  b.querySelector(".preset-badge").textContent=p.badge||(p.kb+" KB");
   b.onclick=function(){var base=document.body.getAttribute("data-base")||"";
    location.href=base+p.tool+"/?preset="+encodeURIComponent(p.id)+"&kb="+p.kb+(p.w?"&w="+p.w+"&h="+p.h:"")};
   box.appendChild(b)})}
