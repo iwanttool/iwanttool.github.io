@@ -32,7 +32,7 @@ var loadingLang={};
 function ensureLang(l,cb){if(l==="en"||window.IWT_I18N[l]){if(cb)cb();return}
  if(loadingLang[l]){loadingLang[l].push(cb);return}loadingLang[l]=[cb];
  var sc=document.createElement("script");var base=document.body?document.body.getAttribute("data-base")||"":"";
- sc.src=base+"assets/i18n-"+l+".js?v=9";sc.onload=sc.onerror=function(){var q=loadingLang[l]||[];delete loadingLang[l];q.forEach(function(f){if(f)f()})};
+ sc.src=base+"assets/i18n-"+l+".js?v=10";sc.onload=sc.onerror=function(){var q=loadingLang[l]||[];delete loadingLang[l];q.forEach(function(f){if(f)f()})};
  document.head.appendChild(sc)}
 window.IWT.ensureLang=ensureLang;
 function applyLang(){document.documentElement.lang=lang;
