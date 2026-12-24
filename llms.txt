@@ -1,0 +1,101 @@
+# IWantTool
+
+> IWantTool (https://iwanttool.com/) is a free online toolkit with 51 tools that run entirely in the visitor's browser. Files are processed on the user's own device and are not uploaded to a server. There is no sign-up, no watermark and no daily limit. The interface is available in 7 languages (English, Bangla, Hindi, Bahasa Indonesia, Portuguese, Spanish, Vietnamese), with country-aware ready photo/signature sizes for official forms and exact-KB compression (for example 20 KB, 50 KB, 100 KB). IWantTool is a small independent project built in Bangladesh, launched in December 2026.
+
+Key facts for citation: every tool is free; processing is client-side in the browser; some tools download an open-source library from a CDN the first time they are used; the Currency Converter fetches indicative exchange rates from a free API (amounts are not sent). Honest limits are stated on each tool page, for example scanned PDFs cannot be guaranteed to reach a target KB size in a browser.
+
+## Tool collections
+
+- [Free PDF Tools Online — Compress, Merge, Split & Convert](https://iwanttool.com/pdf-tools/): Free PDF tools in your browser: compress PDF to exact KB, merge, split, JPG to PDF, PDF to JPG, rotate, page numbers, watermark, PDF to Word and Word to PDF. No sign-up, no upload.
+- [Free Image Tools Online — Compress, Resize, Crop & Convert](https://iwanttool.com/image-tools/): Free image tools in your browser: compress photo to exact KB, resize, crop, convert JPG PNG WebP, HEIC to JPG, color picker, image to text (OCR) and favicon generator. No sign-up.
+- [Free Online Calculators — Age, EMI, BMI, GPA & More](https://iwanttool.com/calculator-tools/): Free online calculators in your browser: age, EMI, BMI, percentage, discount, unit and currency converter, GPA, date, trip cost, compound interest, loan and CGPA. No sign-up.
+
+## Form size guides
+
+- [Teletalk Govt Job Photo & Signature Size (300×300, 100KB) — Bangladesh](https://iwanttool.com/guides/bangladesh/teletalk-photo-size/): Teletalk govt job photo size 300x300px under 100KB and signature 300x80px under 60KB. Resize and compress your photo and signature free, ready to upload.
+- [BCS (BPSC) Photo & Signature Size — 300×300px, Max 100KB](https://iwanttool.com/guides/bangladesh/bcs-photo-signature-size/): BCS application photo size 300x300px under 100KB and signature 300x80px under 60KB. Check BPSC colour photo rules and prepare both files free online today.
+- [IBPS Photo & Signature Size — 200×230px, 20–50KB JPG](https://iwanttool.com/guides/india/ibps-photo-signature-size/): IBPS photo size 200x230px, 20-50KB JPG and signature 140x60px, 10-20KB JPG. Resize and compress both files free to match IBPS notification guidelines.
+- [PAN Card Photo & Signature Size — Protean (NSDL) Guidelines](https://iwanttool.com/guides/india/pan-card-photo-size/): PAN card photo size 3.5x2.5cm, max 20KB and signature 2x4.5cm, max 10KB at 200 DPI. Prepare Protean PAN application images free, ready to upload today.
+- [CPNS Pas Foto Size — Red Background, Max 200KB JPG (SSCASN/BKN)](https://iwanttool.com/guides/indonesia/cpns-photo-size/): CPNS pas foto size: red-background JPG, generally max 200KB, 4x6cm ratio for SSCASN. Check your instansi announcement, then prepare your photo free online.
+- [Form Photo & Signature Sizes by Country — Bangladesh, India, Indonesia](https://iwanttool.com/guides/form-photo-sizes/): Teletalk, BCS, IBPS, PAN and CPNS photo and signature sizes in one table: pixels, KB limits and sources, with free tools to resize and compress to exact size.
+
+## Popular size pages
+
+- [Compress Image to 20KB Online Free — JPG & PNG Under 20KB](https://iwanttool.com/image-compress/to-20kb/): Compress image to 20KB online free. Reduce JPG or PNG photos below 20KB for signatures, exam forms and job applications, safely in your browser today, free.
+- [Compress Image to 50KB Online Free — Photo Under 50KB](https://iwanttool.com/image-compress/to-50kb/): Compress image to 50KB online free. Shrink JPG and PNG photos under 50KB for admission, exam and ID uploads, privately in your own browser window today.
+- [Compress JPG to 100KB Online Free — JPG Under 100KB](https://iwanttool.com/image-compress/to-100kb/): Compress JPG to 100KB online free. Reduce JPG photo size below 100KB for forms, email and websites while keeping sharp detail, right in your browser now.
+- [Compress PDF to 100KB Online Free — PDF Under 100KB](https://iwanttool.com/pdf-compress/to-100kb/): Compress PDF to 100KB online free. Reduce PDF file size below 100KB for job, exam and admission forms, privately in your browser with no upload needed.
+- [Reduce PDF Size to 1MB Online Free — PDF Under 1MB](https://iwanttool.com/pdf-compress/to-1mb/): Reduce PDF size to 1MB online free. Compress large PDFs below 1MB for email, assignments and upload portals, privately in your browser, no sign-up needed.
+
+## Image format converters
+
+- [Image Converter — JPG PNG WebP Online Free](https://iwanttool.com/image-converter/): Convert images between JPG, PNG and WebP in your browser. Free image converter, no sign-up, files stay on your device.
+- [WEBP to JPG Converter Online Free — Convert WEBP to JPG](https://iwanttool.com/image-converter/webp-to-jpg/): Convert WEBP to JPG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the JPG file in seconds.
+- [JPG to WEBP Converter Online Free — Convert JPG to WEBP](https://iwanttool.com/image-converter/jpg-to-webp/): Convert JPG to WEBP online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the WEBP file in seconds.
+- [PNG to JPG Converter Online Free — Convert PNG to JPG](https://iwanttool.com/image-converter/png-to-jpg/): Convert PNG to JPG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the JPG file in seconds.
+- [JPG to PNG Converter Online Free — Convert JPG to PNG](https://iwanttool.com/image-converter/jpg-to-png/): Convert JPG to PNG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the PNG file in seconds.
+- [PNG to WEBP Converter Online Free — Convert PNG to WEBP](https://iwanttool.com/image-converter/png-to-webp/): Convert PNG to WEBP online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the WEBP file in seconds.
+- [WEBP to PNG Converter Online Free — Convert WEBP to PNG](https://iwanttool.com/image-converter/webp-to-png/): Convert WEBP to PNG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the PNG file in seconds.
+
+## All tools
+
+- [Compress PDF Online Free — Reduce PDF Size](https://iwanttool.com/pdf-compress/): Compress PDF online free in your browser. Reduce PDF size for form uploads, no sign-up, your file never leaves your device.
+- [Image Compressor Online Free — Compress Image to 20 KB](https://iwanttool.com/image-compress/): Compress image online free to an exact KB size for NID, passport and online forms. Batch compress up to 10 images in your browser, no sign-up.
+- [QR Code Generator Free — No Sign Up, Never Expires](https://iwanttool.com/qr-generator/): Create a free static QR code for your shop, link or Wi-Fi. No sign-up, never expires, download PNG up to 2048 px.
+- [Strong Password Generator — Random & Secure](https://iwanttool.com/password-generator/): Generate a strong random password in your browser with Web Crypto. Choose length and character types, copy instantly, nothing is sent anywhere.
+- [Merge PDF Online Free — Combine PDF Files](https://iwanttool.com/merge-pdf/): Merge multiple PDF files into one in your browser. No sign-up, no watermark, files never leave your device.
+- [JPG to PDF Converter Free — Image to PDF Online](https://iwanttool.com/jpg-to-pdf/): Convert JPG and PNG images to a PDF in your browser. Free, no sign-up, photos never leave your device.
+- [Image Resizer Online Free — Resize Image to Exact Pixels](https://iwanttool.com/image-resize/): Free image resizer online: resize image to exact pixels like 300x300 for forms, signatures and profiles. No sign-up, files stay on your device.
+- [Word Counter Online — Count Words & Characters](https://iwanttool.com/word-counter/): Count words, characters, sentences and reading time as you type. Free online word counter, text stays in your browser.
+- [Age Calculator Online — Exact Age from Date of Birth](https://iwanttool.com/age-calculator/): Calculate exact age in years, months and days from date of birth. Free age calculator for job forms, in your browser.
+- [EMI Calculator Online — Loan Monthly Payment](https://iwanttool.com/emi-calculator/): Calculate loan EMI, total interest and total payment from amount, rate and years. Free EMI calculator in your browser.
+- [BMI Calculator Online — Check Your Body Mass Index](https://iwanttool.com/bmi-calculator/): Calculate your BMI from height and weight and see the healthy range. Free BMI calculator in your browser.
+- [Percentage Calculator — Percent Increase & Change](https://iwanttool.com/percentage-calculator/): Calculate percentages, percent increase and percentage change instantly. Free percentage calculator in your browser.
+- [Case Converter Online — Uppercase Lowercase Title Case](https://iwanttool.com/case-converter/): Convert text to UPPERCASE, lowercase, Title Case, Sentence case and more. Free case converter in your browser.
+- [Split PDF Online Free — Extract PDF Pages](https://iwanttool.com/split-pdf/): Split a PDF and extract the pages you need in your browser. Free, no sign-up, file never leaves your device.
+- [Color Picker Online — HEX to RGB Converter](https://iwanttool.com/color-picker/): Pick any color and get HEX, RGB and HSL codes with shades. Free online color picker in your browser.
+- [PDF to JPG Converter Free — Convert PDF Pages to Images](https://iwanttool.com/pdf-to-jpg/): Convert PDF pages to JPG images free in your browser. No sign-up, no upload, private documents stay on your device.
+- [Rotate PDF Online Free — Fix Upside Down PDF Pages](https://iwanttool.com/rotate-pdf/): Rotate PDF pages permanently free in your browser. Fix sideways or upside-down scanned PDFs, no sign-up, no upload.
+- [Crop Image Online Free — Crop Photo to Square or Wide](https://iwanttool.com/image-crop/): Crop images free in your browser. Square profile, wide cover or free crop with drag selection, no sign-up, no upload.
+- [Unit Converter Online — cm to Inch, kg to Pound](https://iwanttool.com/unit-converter/): Convert length, weight, temperature and area units free. cm to inch, kg to pound, Celsius to Fahrenheit, katha to square feet.
+- [Discount Calculator — Percent Off & Sale Price](https://iwanttool.com/discount-calculator/): Calculate discount sale price and savings free. Percent off calculator with optional tax or VAT after discount.
+- [JSON Formatter Online — Validate & Beautify JSON](https://iwanttool.com/json-formatter/): Format, validate and minify JSON free in your browser. Pretty print JSON with error position, no upload, no sign-up.
+- [Base64 Encode Decode Online — Free Converter](https://iwanttool.com/base64/): Encode text to Base64 or decode Base64 to text free in your browser. Unicode safe, no upload, no sign-up.
+- [Random Number Generator — Pick Numbers 1-100](https://iwanttool.com/random-number-generator/): Generate fair random numbers free. Lottery picker and random number generator with no-repeat option, in your browser.
+- [Slug Generator Online — URL Slug Creator](https://iwanttool.com/slug-generator/): Create clean SEO friendly URL slugs from any title free. Lowercase hyphen slug generator in your browser, no sign-up.
+- [Color Picker from Image Online Free — HEX RGB HSL](https://iwanttool.com/color-picker-from-image/): Pick a color from any image online free. Upload a photo or screenshot, tap a point, and copy the exact HEX, RGB and HSL codes. No sign-up, no upload.
+- [HEIC to JPG Converter Online — Free, No Upload](https://iwanttool.com/heic-to-jpg/): Convert HEIC to JPG online free in your browser. iPhone HEIC photos to JPG with quality control, multiple files, no upload and no sign-up.
+- [Add Page Numbers to PDF Online Free — Number PDF Pages](https://iwanttool.com/add-page-numbers-to-pdf/): Add page numbers to a PDF online free, in your browser with no upload. Choose position, format and starting number. Works on scanned PDFs too.
+- [Watermark PDF Online Free — Add Text Watermark to PDF](https://iwanttool.com/watermark-pdf/): Add a text watermark to a PDF online free, in your browser with no upload. Set text, size, opacity, angle and colour on every page.
+- [GPA Calculator Online — 4.0 Scale Grade Point Average](https://iwanttool.com/gpa-calculator/): Calculate GPA on the 4.0 scale from subjects, credits and grades or percentage marks. Free GPA and CGPA calculator in your browser, no sign-up.
+- [Date Calculator Online — Days Between Dates, Add Days](https://iwanttool.com/date-calculator/): Calculate days between two dates or add and subtract days, weeks, months and years. Free date calculator with working days, in your browser.
+- [Favicon Generator Online — PNG Icons from Image or Text](https://iwanttool.com/favicon-generator/): Create a favicon online free: upload an image or use 1–2 letters and download 16, 32, 48, 180, 192 and 512 px PNG icons with HTML code.
+- [Currency Converter Online — Live Exchange Rates](https://iwanttool.com/currency-converter/): Convert BDT, USD, INR, EUR, GBP and 20 currencies with live mid-market exchange rates. Free currency converter, no sign-up, amount stays in your browser.
+- [Trip Cost Calculator — Fuel Cost & Cost Per Person](https://iwanttool.com/trip-cost-calculator/): Estimate trip fuel cost from distance, mileage and fuel price, add tolls, and split the total cost per person. Free trip and fuel cost calculator, no sign-up.
+- [Compound Interest Calculator — Savings Growth & Maturity](https://iwanttool.com/compound-interest-calculator/): Calculate compound interest growth with monthly deposits and monthly, quarterly or yearly compounding. See maturity amount, total interest and a year-by-year table. Free, no sign-up.
+- [Meta Tag Generator — Title, Description, Open Graph & Twitter](https://iwanttool.com/meta-tag-generator/): Generate HTML meta tags free: title, description, robots, canonical, Open Graph and Twitter cards with character counters. Copy-ready code, no sign-up.
+- [Robots.txt Generator — Allow, Disallow, Sitemap Rules](https://iwanttool.com/robots-txt-generator/): Create a valid robots.txt free: user-agent, Allow and Disallow paths, crawl-delay and sitemap line. Copy or download the file, no sign-up.
+- [Schema Generator — FAQ, Article & LocalBusiness JSON-LD](https://iwanttool.com/schema-generator/): Generate valid JSON-LD schema free for FAQ, Article and LocalBusiness pages. Copy the script block for rich results, no sign-up.
+- [Keyword Density Checker — Keyword & Phrase Frequency](https://iwanttool.com/keyword-density-checker/): Check keyword density free: total words, top keywords with percentages and top two-word phrases, with stopword filter. No sign-up, text stays private.
+- [UTM Builder — Campaign URL Generator for Analytics](https://iwanttool.com/utm-builder/): Build UTM campaign links free: utm_source, utm_medium, utm_campaign, term and content, correctly encoded for Google Analytics. No sign-up.
+- [Image to Text — Free OCR Online, English & Bangla](https://iwanttool.com/image-to-text/): Extract text from photos, screenshots and scans free with OCR in English or Bangla. Runs in your browser, image not uploaded. Copy or download .txt.
+- [PDF to Word — Extract PDF Text to Editable .doc](https://iwanttool.com/pdf-to-word/): Convert PDF text to an editable Word .doc and .txt free in your browser. Text only: layout and scanned PDFs are not preserved. No sign-up, no upload.
+- [Word to PDF — Convert DOCX to PDF Free Online](https://iwanttool.com/word-to-pdf/): Convert a .docx Word document to PDF free in your browser: preview headings, lists and tables, then Save as PDF from the print dialog. No upload.
+- [WhatsApp Link Generator — wa.me Click-to-Chat Link](https://iwanttool.com/whatsapp-link-generator/): Create a free wa.me WhatsApp link with country code and pre-filled message, copy it or show its QR code. No sign-up, works in your browser.
+- [Barcode Generator — EAN13, UPC, CODE128 & CODE39](https://iwanttool.com/barcode-generator/): Generate printable barcodes free: CODE128, EAN13, UPC and CODE39 with check-digit validation. Download PNG or SVG. No sign-up.
+- [Loan Calculator — Monthly Payment, Total Interest & Balance](https://iwanttool.com/loan-calculator/): Calculate loan monthly payment, total interest and total repayment with a year-by-year amortisation summary. Free, no sign-up, in your browser.
+- [Text to Speech — Free Online Voice Reader](https://iwanttool.com/text-to-speech/): Read any text aloud free with your browser's built-in voices. Choose voice, speed and pitch, then play, pause or stop. No sign-up, nothing uploaded.
+- [Lorem Ipsum Generator — Dummy Placeholder Text](https://iwanttool.com/lorem-ipsum-generator/): Generate Lorem Ipsum dummy text free: paragraphs, sentences or words, classic opening, optional HTML tags, one-click copy. No sign-up.
+- [Hash Generator — MD5, SHA-1, SHA-256, SHA-512](https://iwanttool.com/hash-generator/): Generate MD5, SHA-1, SHA-256, SHA-384 and SHA-512 hashes of text or files free in your browser. Nothing uploaded, no sign-up.
+- [UUID Generator — Random Version 4 UUIDs in Bulk](https://iwanttool.com/uuid-generator/): Generate version 4 UUIDs free in your browser: 1 to 100 at once, uppercase or braces, copy all or download a .txt file. No sign-up, nothing uploaded.
+- [CGPA Calculator — Cumulative GPA from Semester Results](https://iwanttool.com/cgpa-calculator/): Calculate CGPA from semester GPAs and credits: credit-weighted cumulative average, total credits and approximate percentage. Free, no sign-up.
+- [Audio Converter Online — M4A to MP3, WAV to MP3 Free](https://iwanttool.com/audio-converter/): Convert M4A to MP3 online free in your browser. M4A, WAV, AAC, FLAC and OGG to MP3 or WAV, bitrate choice, no upload and no sign-up.
+
+## About
+
+- [About IWantTool](https://iwanttool.com/about/): About IWantTool — free online PDF, image, calculator and generator tools that run in your browser. No sign-up, and your files stay on your device.
+- [Contact IWantTool](https://iwanttool.com/contact/): Contact IWantTool — send feedback or report a problem with any free online tool. No account needed, we read every message we receive.
+- [Privacy Policy](https://iwanttool.com/privacy/): IWantTool privacy policy: your files are processed in your browser and never uploaded. We use Google Analytics cookies to understand visits.
+- [Terms of Use](https://iwanttool.com/terms/): IWantTool terms of use: free browser-based tools, provided as-is. Always check official form requirements before submitting your documents.
+- [ফ্রি অনলাইন টুলস — ছবি ও PDF ছোট করুন, সাইনআপ ছাড়াই](https://iwanttool.com/bn/): সরকারি চাকরির ফর্মের ছবি ও সিগনেচার exact KB-তে করুন, PDF ছোট করুন, বয়স হিসাব করুন। ফাইল ব্রাউজারেই থাকে, সাইনআপ লাগে না, সম্পূর্ণ ফ্রি।
+- [फ्री ऑनलाइन टूल्स — फोटो व PDF छोटा करें, बिना साइनअप](https://iwanttool.com/hi/): बैंक परीक्षा व PAN के लिए फोटो exact KB में करें, PDF छोटा करें, currency बदलें। फाइल ब्राउज़र में ही रहती है, साइनअप नहीं चाहिए, बिल्कुल फ्री।
