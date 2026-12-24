@@ -86,3 +86,6 @@ section p,section li,details p{overflow-wrap:anywhere}
 [data-theme=dark] .preset-badge{background:#14301f;color:#86efac}
 .preset-arrow{flex:0 0 auto;color:var(--sub);font-size:20px}
 @media(max-width:560px){.preset-row{gap:11px;padding:15px 14px}.preset-ic{flex-basis:34px;width:34px}.preset-ic svg{width:25px;height:25px}.preset-name{font-size:16px}.preset-badge{padding:6px 9px;font-size:13.5px}.preset-row .tag{display:none}}
+.answer-block{background:var(--surface);border:1px solid var(--border);border-left:4px solid #16a34a;border-radius:16px;padding:22px 24px;margin:26px 0 4px}
+.answer-block h2{font-size:24px}
+.answer-block p{margin:0;overflow-wrap:anywhere}
