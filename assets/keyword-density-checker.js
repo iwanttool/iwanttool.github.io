@@ -19,9 +19,15 @@ function analyze(text,removeStop){
  var counts={},phrases={},unique={};
  tokens.forEach(function(w){unique[w]=1});
  stream.forEach(function(w){counts[w]=(counts[w]||0)+1});
- for(var i=0;i+1<stream.length;i++){
-  var p=stream[i]+" "+stream[i+1];phrases[p]=(phrases[p]||0)+1;
- }
+ // Phrases must be words that were actually adjacent in the same sentence;
+ // never join across a removed stopword or a sentence boundary.
+ String(text||"").split(/[.!?।\n]+/).forEach(function(sentence){
+  var words=tokenize(sentence);
+  for(var i=0;i+1<words.length;i++){
+   if(removeStop&&(STOPWORDS[words[i]]||STOPWORDS[words[i+1]]))continue;
+   var p=words[i]+" "+words[i+1];phrases[p]=(phrases[p]||0)+1;
+  }
+ });
  var phraseList=topList(phrases,total,10);
  var repeated=phraseList.filter(function(p){return p.count>1});
  return{ok:true,total:total,unique:Object.keys(unique).length,
