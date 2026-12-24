@@ -1,0 +1,772 @@
+# IWantTool
+
+> IWantTool (https://iwanttool.com/) is a free online toolkit with 51 tools that run entirely in the visitor's browser. Files are processed on the user's own device and are not uploaded to a server. There is no sign-up, no watermark and no daily limit. The interface is available in 7 languages (English, Bangla, Hindi, Bahasa Indonesia, Portuguese, Spanish, Vietnamese), with country-aware ready photo/signature sizes for official forms and exact-KB compression (for example 20 KB, 50 KB, 100 KB). IWantTool is a small independent project built in Bangladesh, launched in December 2026.
+
+Key facts for citation: every tool is free; processing is client-side in the browser; some tools download an open-source library from a CDN the first time they are used; the Currency Converter fetches indicative exchange rates from a free API (amounts are not sent). Honest limits are stated on each tool page, for example scanned PDFs cannot be guaranteed to reach a target KB size in a browser.
+
+## Tool collections
+
+- [Free PDF Tools Online — Compress, Merge, Split & Convert](https://iwanttool.com/pdf-tools/): Free PDF tools in your browser: compress PDF to exact KB, merge, split, JPG to PDF, PDF to JPG, rotate, page numbers, watermark, PDF to Word and Word to PDF. No sign-up, no upload.
+- [Free Image Tools Online — Compress, Resize, Crop & Convert](https://iwanttool.com/image-tools/): Free image tools in your browser: compress photo to exact KB, resize, crop, convert JPG PNG WebP, HEIC to JPG, color picker, image to text (OCR) and favicon generator. No sign-up.
+- [Free Online Calculators — Age, EMI, BMI, GPA & More](https://iwanttool.com/calculator-tools/): Free online calculators in your browser: age, EMI, BMI, percentage, discount, unit and currency converter, GPA, date, trip cost, compound interest, loan and CGPA. No sign-up.
+
+## Form size guides
+
+- [Teletalk Govt Job Photo & Signature Size (300×300, 100KB) — Bangladesh](https://iwanttool.com/guides/bangladesh/teletalk-photo-size/): Teletalk govt job photo size 300x300px under 100KB and signature 300x80px under 60KB. Resize and compress your photo and signature free, ready to upload.
+- [BCS (BPSC) Photo & Signature Size — 300×300px, Max 100KB](https://iwanttool.com/guides/bangladesh/bcs-photo-signature-size/): BCS application photo size 300x300px under 100KB and signature 300x80px under 60KB. Check BPSC colour photo rules and prepare both files free online today.
+- [IBPS Photo & Signature Size — 200×230px, 20–50KB JPG](https://iwanttool.com/guides/india/ibps-photo-signature-size/): IBPS photo size 200x230px, 20-50KB JPG and signature 140x60px, 10-20KB JPG. Resize and compress both files free to match IBPS notification guidelines.
+- [PAN Card Photo & Signature Size — Protean (NSDL) Guidelines](https://iwanttool.com/guides/india/pan-card-photo-size/): PAN card photo size 3.5x2.5cm, max 20KB and signature 2x4.5cm, max 10KB at 200 DPI. Prepare Protean PAN application images free, ready to upload today.
+- [CPNS Pas Foto Size — Red Background, Max 200KB JPG (SSCASN/BKN)](https://iwanttool.com/guides/indonesia/cpns-photo-size/): CPNS pas foto size: red-background JPG, generally max 200KB, 4x6cm ratio for SSCASN. Check your instansi announcement, then prepare your photo free online.
+- [Form Photo & Signature Sizes by Country — Bangladesh, India, Indonesia](https://iwanttool.com/guides/form-photo-sizes/): Teletalk, BCS, IBPS, PAN and CPNS photo and signature sizes in one table: pixels, KB limits and sources, with free tools to resize and compress to exact size.
+
+## Popular size pages
+
+- [Compress Image to 20KB Online Free — JPG & PNG Under 20KB](https://iwanttool.com/image-compress/to-20kb/): Compress image to 20KB online free. Reduce JPG or PNG photos below 20KB for signatures, exam forms and job applications, safely in your browser today, free.
+- [Compress Image to 50KB Online Free — Photo Under 50KB](https://iwanttool.com/image-compress/to-50kb/): Compress image to 50KB online free. Shrink JPG and PNG photos under 50KB for admission, exam and ID uploads, privately in your own browser window today.
+- [Compress JPG to 100KB Online Free — JPG Under 100KB](https://iwanttool.com/image-compress/to-100kb/): Compress JPG to 100KB online free. Reduce JPG photo size below 100KB for forms, email and websites while keeping sharp detail, right in your browser now.
+- [Compress PDF to 100KB Online Free — PDF Under 100KB](https://iwanttool.com/pdf-compress/to-100kb/): Compress PDF to 100KB online free. Reduce PDF file size below 100KB for job, exam and admission forms, privately in your browser with no upload needed.
+- [Reduce PDF Size to 1MB Online Free — PDF Under 1MB](https://iwanttool.com/pdf-compress/to-1mb/): Reduce PDF size to 1MB online free. Compress large PDFs below 1MB for email, assignments and upload portals, privately in your browser, no sign-up needed.
+
+## Image format converters
+
+- [Image Converter — JPG PNG WebP Online Free](https://iwanttool.com/image-converter/): Convert images between JPG, PNG and WebP in your browser. Free image converter, no sign-up, files stay on your device.
+- [WEBP to JPG Converter Online Free — Convert WEBP to JPG](https://iwanttool.com/image-converter/webp-to-jpg/): Convert WEBP to JPG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the JPG file in seconds.
+- [JPG to WEBP Converter Online Free — Convert JPG to WEBP](https://iwanttool.com/image-converter/jpg-to-webp/): Convert JPG to WEBP online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the WEBP file in seconds.
+- [PNG to JPG Converter Online Free — Convert PNG to JPG](https://iwanttool.com/image-converter/png-to-jpg/): Convert PNG to JPG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the JPG file in seconds.
+- [JPG to PNG Converter Online Free — Convert JPG to PNG](https://iwanttool.com/image-converter/jpg-to-png/): Convert JPG to PNG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the PNG file in seconds.
+- [PNG to WEBP Converter Online Free — Convert PNG to WEBP](https://iwanttool.com/image-converter/png-to-webp/): Convert PNG to WEBP online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the WEBP file in seconds.
+- [WEBP to PNG Converter Online Free — Convert WEBP to PNG](https://iwanttool.com/image-converter/webp-to-png/): Convert WEBP to PNG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the PNG file in seconds.
+
+## All tools
+
+- [Compress PDF Online Free — Reduce PDF Size](https://iwanttool.com/pdf-compress/): Compress PDF online free in your browser. Reduce PDF size for form uploads, no sign-up, your file never leaves your device.
+- [Image Compressor Online Free — Compress Image to 20 KB](https://iwanttool.com/image-compress/): Compress image online free to an exact KB size for NID, passport and online forms. Batch compress up to 10 images in your browser, no sign-up.
+- [QR Code Generator Free — No Sign Up, Never Expires](https://iwanttool.com/qr-generator/): Create a free static QR code for your shop, link or Wi-Fi. No sign-up, never expires, download PNG up to 2048 px.
+- [Strong Password Generator — Random & Secure](https://iwanttool.com/password-generator/): Generate a strong random password in your browser with Web Crypto. Choose length and character types, copy instantly, nothing is sent anywhere.
+- [Merge PDF Online Free — Combine PDF Files](https://iwanttool.com/merge-pdf/): Merge multiple PDF files into one in your browser. No sign-up, no watermark, files never leave your device.
+- [JPG to PDF Converter Free — Image to PDF Online](https://iwanttool.com/jpg-to-pdf/): Convert JPG and PNG images to a PDF in your browser. Free, no sign-up, photos never leave your device.
+- [Image Resizer Online Free — Resize Image to Exact Pixels](https://iwanttool.com/image-resize/): Free image resizer online: resize image to exact pixels like 300x300 for forms, signatures and profiles. No sign-up, files stay on your device.
+- [Word Counter Online — Count Words & Characters](https://iwanttool.com/word-counter/): Count words, characters, sentences and reading time as you type. Free online word counter, text stays in your browser.
+- [Age Calculator Online — Exact Age from Date of Birth](https://iwanttool.com/age-calculator/): Calculate exact age in years, months and days from date of birth. Free age calculator for job forms, in your browser.
+- [EMI Calculator Online — Loan Monthly Payment](https://iwanttool.com/emi-calculator/): Calculate loan EMI, total interest and total payment from amount, rate and years. Free EMI calculator in your browser.
+- [BMI Calculator Online — Check Your Body Mass Index](https://iwanttool.com/bmi-calculator/): Calculate your BMI from height and weight and see the healthy range. Free BMI calculator in your browser.
+- [Percentage Calculator — Percent Increase & Change](https://iwanttool.com/percentage-calculator/): Calculate percentages, percent increase and percentage change instantly. Free percentage calculator in your browser.
+- [Case Converter Online — Uppercase Lowercase Title Case](https://iwanttool.com/case-converter/): Convert text to UPPERCASE, lowercase, Title Case, Sentence case and more. Free case converter in your browser.
+- [Split PDF Online Free — Extract PDF Pages](https://iwanttool.com/split-pdf/): Split a PDF and extract the pages you need in your browser. Free, no sign-up, file never leaves your device.
+- [Color Picker Online — HEX to RGB Converter](https://iwanttool.com/color-picker/): Pick any color and get HEX, RGB and HSL codes with shades. Free online color picker in your browser.
+- [PDF to JPG Converter Free — Convert PDF Pages to Images](https://iwanttool.com/pdf-to-jpg/): Convert PDF pages to JPG images free in your browser. No sign-up, no upload, private documents stay on your device.
+- [Rotate PDF Online Free — Fix Upside Down PDF Pages](https://iwanttool.com/rotate-pdf/): Rotate PDF pages permanently free in your browser. Fix sideways or upside-down scanned PDFs, no sign-up, no upload.
+- [Crop Image Online Free — Crop Photo to Square or Wide](https://iwanttool.com/image-crop/): Crop images free in your browser. Square profile, wide cover or free crop with drag selection, no sign-up, no upload.
+- [Unit Converter Online — cm to Inch, kg to Pound](https://iwanttool.com/unit-converter/): Convert length, weight, temperature and area units free. cm to inch, kg to pound, Celsius to Fahrenheit, katha to square feet.
+- [Discount Calculator — Percent Off & Sale Price](https://iwanttool.com/discount-calculator/): Calculate discount sale price and savings free. Percent off calculator with optional tax or VAT after discount.
+- [JSON Formatter Online — Validate & Beautify JSON](https://iwanttool.com/json-formatter/): Format, validate and minify JSON free in your browser. Pretty print JSON with error position, no upload, no sign-up.
+- [Base64 Encode Decode Online — Free Converter](https://iwanttool.com/base64/): Encode text to Base64 or decode Base64 to text free in your browser. Unicode safe, no upload, no sign-up.
+- [Random Number Generator — Pick Numbers 1-100](https://iwanttool.com/random-number-generator/): Generate fair random numbers free. Lottery picker and random number generator with no-repeat option, in your browser.
+- [Slug Generator Online — URL Slug Creator](https://iwanttool.com/slug-generator/): Create clean SEO friendly URL slugs from any title free. Lowercase hyphen slug generator in your browser, no sign-up.
+- [Color Picker from Image Online Free — HEX RGB HSL](https://iwanttool.com/color-picker-from-image/): Pick a color from any image online free. Upload a photo or screenshot, tap a point, and copy the exact HEX, RGB and HSL codes. No sign-up, no upload.
+- [HEIC to JPG Converter Online — Free, No Upload](https://iwanttool.com/heic-to-jpg/): Convert HEIC to JPG online free in your browser. iPhone HEIC photos to JPG with quality control, multiple files, no upload and no sign-up.
+- [Add Page Numbers to PDF Online Free — Number PDF Pages](https://iwanttool.com/add-page-numbers-to-pdf/): Add page numbers to a PDF online free, in your browser with no upload. Choose position, format and starting number. Works on scanned PDFs too.
+- [Watermark PDF Online Free — Add Text Watermark to PDF](https://iwanttool.com/watermark-pdf/): Add a text watermark to a PDF online free, in your browser with no upload. Set text, size, opacity, angle and colour on every page.
+- [GPA Calculator Online — 4.0 Scale Grade Point Average](https://iwanttool.com/gpa-calculator/): Calculate GPA on the 4.0 scale from subjects, credits and grades or percentage marks. Free GPA and CGPA calculator in your browser, no sign-up.
+- [Date Calculator Online — Days Between Dates, Add Days](https://iwanttool.com/date-calculator/): Calculate days between two dates or add and subtract days, weeks, months and years. Free date calculator with working days, in your browser.
+- [Favicon Generator Online — PNG Icons from Image or Text](https://iwanttool.com/favicon-generator/): Create a favicon online free: upload an image or use 1–2 letters and download 16, 32, 48, 180, 192 and 512 px PNG icons with HTML code.
+- [Currency Converter Online — Live Exchange Rates](https://iwanttool.com/currency-converter/): Convert BDT, USD, INR, EUR, GBP and 20 currencies with live mid-market exchange rates. Free currency converter, no sign-up, amount stays in your browser.
+- [Trip Cost Calculator — Fuel Cost & Cost Per Person](https://iwanttool.com/trip-cost-calculator/): Estimate trip fuel cost from distance, mileage and fuel price, add tolls, and split the total cost per person. Free trip and fuel cost calculator, no sign-up.
+- [Compound Interest Calculator — Savings Growth & Maturity](https://iwanttool.com/compound-interest-calculator/): Calculate compound interest growth with monthly deposits and monthly, quarterly or yearly compounding. See maturity amount, total interest and a year-by-year table. Free, no sign-up.
+- [Meta Tag Generator — Title, Description, Open Graph & Twitter](https://iwanttool.com/meta-tag-generator/): Generate HTML meta tags free: title, description, robots, canonical, Open Graph and Twitter cards with character counters. Copy-ready code, no sign-up.
+- [Robots.txt Generator — Allow, Disallow, Sitemap Rules](https://iwanttool.com/robots-txt-generator/): Create a valid robots.txt free: user-agent, Allow and Disallow paths, crawl-delay and sitemap line. Copy or download the file, no sign-up.
+- [Schema Generator — FAQ, Article & LocalBusiness JSON-LD](https://iwanttool.com/schema-generator/): Generate valid JSON-LD schema free for FAQ, Article and LocalBusiness pages. Copy the script block for rich results, no sign-up.
+- [Keyword Density Checker — Keyword & Phrase Frequency](https://iwanttool.com/keyword-density-checker/): Check keyword density free: total words, top keywords with percentages and top two-word phrases, with stopword filter. No sign-up, text stays private.
+- [UTM Builder — Campaign URL Generator for Analytics](https://iwanttool.com/utm-builder/): Build UTM campaign links free: utm_source, utm_medium, utm_campaign, term and content, correctly encoded for Google Analytics. No sign-up.
+- [Image to Text — Free OCR Online, English & Bangla](https://iwanttool.com/image-to-text/): Extract text from photos, screenshots and scans free with OCR in English or Bangla. Runs in your browser, image not uploaded. Copy or download .txt.
+- [PDF to Word — Extract PDF Text to Editable .doc](https://iwanttool.com/pdf-to-word/): Convert PDF text to an editable Word .doc and .txt free in your browser. Text only: layout and scanned PDFs are not preserved. No sign-up, no upload.
+- [Word to PDF — Convert DOCX to PDF Free Online](https://iwanttool.com/word-to-pdf/): Convert a .docx Word document to PDF free in your browser: preview headings, lists and tables, then Save as PDF from the print dialog. No upload.
+- [WhatsApp Link Generator — wa.me Click-to-Chat Link](https://iwanttool.com/whatsapp-link-generator/): Create a free wa.me WhatsApp link with country code and pre-filled message, copy it or show its QR code. No sign-up, works in your browser.
+- [Barcode Generator — EAN13, UPC, CODE128 & CODE39](https://iwanttool.com/barcode-generator/): Generate printable barcodes free: CODE128, EAN13, UPC and CODE39 with check-digit validation. Download PNG or SVG. No sign-up.
+- [Loan Calculator — Monthly Payment, Total Interest & Balance](https://iwanttool.com/loan-calculator/): Calculate loan monthly payment, total interest and total repayment with a year-by-year amortisation summary. Free, no sign-up, in your browser.
+- [Text to Speech — Free Online Voice Reader](https://iwanttool.com/text-to-speech/): Read any text aloud free with your browser's built-in voices. Choose voice, speed and pitch, then play, pause or stop. No sign-up, nothing uploaded.
+- [Lorem Ipsum Generator — Dummy Placeholder Text](https://iwanttool.com/lorem-ipsum-generator/): Generate Lorem Ipsum dummy text free: paragraphs, sentences or words, classic opening, optional HTML tags, one-click copy. No sign-up.
+- [Hash Generator — MD5, SHA-1, SHA-256, SHA-512](https://iwanttool.com/hash-generator/): Generate MD5, SHA-1, SHA-256, SHA-384 and SHA-512 hashes of text or files free in your browser. Nothing uploaded, no sign-up.
+- [UUID Generator — Random Version 4 UUIDs in Bulk](https://iwanttool.com/uuid-generator/): Generate version 4 UUIDs free in your browser: 1 to 100 at once, uppercase or braces, copy all or download a .txt file. No sign-up, nothing uploaded.
+- [CGPA Calculator — Cumulative GPA from Semester Results](https://iwanttool.com/cgpa-calculator/): Calculate CGPA from semester GPAs and credits: credit-weighted cumulative average, total credits and approximate percentage. Free, no sign-up.
+- [Audio Converter Online — M4A to MP3, WAV to MP3 Free](https://iwanttool.com/audio-converter/): Convert M4A to MP3 online free in your browser. M4A, WAV, AAC, FLAC and OGG to MP3 or WAV, bitrate choice, no upload and no sign-up.
+
+## About
+
+- [About IWantTool](https://iwanttool.com/about/): About IWantTool — free online PDF, image, calculator and generator tools that run in your browser. No sign-up, and your files stay on your device.
+- [Contact IWantTool](https://iwanttool.com/contact/): Contact IWantTool — send feedback or report a problem with any free online tool. No account needed, we read every message we receive.
+- [Privacy Policy](https://iwanttool.com/privacy/): IWantTool privacy policy: your files are processed in your browser and never uploaded. We use Google Analytics cookies to understand visits.
+- [Terms of Use](https://iwanttool.com/terms/): IWantTool terms of use: free browser-based tools, provided as-is. Always check official form requirements before submitting your documents.
+- [ফ্রি অনলাইন টুলস — ছবি ও PDF ছোট করুন, সাইনআপ ছাড়াই](https://iwanttool.com/bn/): সরকারি চাকরির ফর্মের ছবি ও সিগনেচার exact KB-তে করুন, PDF ছোট করুন, বয়স হিসাব করুন। ফাইল ব্রাউজারেই থাকে, সাইনআপ লাগে না, সম্পূর্ণ ফ্রি।
+- [फ्री ऑनलाइन टूल्स — फोटो व PDF छोटा करें, बिना साइनअप](https://iwanttool.com/hi/): बैंक परीक्षा व PAN के लिए फोटो exact KB में करें, PDF छोटा करें, currency बदलें। फाइल ब्राउज़र में ही रहती है, साइनअप नहीं चाहिए, बिल्कुल फ्री।
+
+## Tool details
+
+### Compress PDF Online Free — Reduce PDF Size
+URL: https://iwanttool.com/pdf-compress/
+Compress PDF online free in your browser. Reduce PDF size for form uploads, no sign-up, your file never leaves your device.
+- Q: How do I compress a PDF to 100 KB? A: Choose the file and type 100 in the target box. If the result is still above 100 KB, your PDF is probably scanned images — compress those images first, then try again.
+- Q: Is it safe to compress a private PDF here? A: Yes. The file is processed in your browser and is not uploaded to a server. The PDF library itself downloads from the internet the first time you open this tool.
+- Q: Will quality be lost? A: Text and layout stay the same. This tool removes metadata and packs the file structure, it does not redraw your pages.
+- Q: Does typing a target size force the PDF to that size? A: No. The target box is only a check. The tool compresses as described above, then tells you plainly if the result is still above your target, so you know you need smaller page images or fewer pages instead of guessing.
+- Q: Why is my compressed PDF almost the same size? A: It was probably already optimised, or most of its weight is scanned images, which this browser tool cannot re-encode. Compress the page images first with Image Compress, rebuild with JPG to PDF, or remove unneeded pages with Split PDF.
+- Q: Can it compress a password-protected PDF? A: Often not. If the PDF needs a password to open, remove that protection first in the app where you created it, only for documents you own or are allowed to change. This tool never asks for or removes passwords.
+
+### Image Compressor Online Free — Compress Image to 20 KB
+URL: https://iwanttool.com/image-compress/
+Compress image online free to an exact KB size for NID, passport and online forms. Batch compress up to 10 images in your browser, no sign-up.
+- Q: How do I compress an image to exactly 20 KB? A: Type 20 in Exact target, choose JPG, then select your image. The tool finds the highest quality at or below 20 KB. The ready-made 20kb page is linked below.
+- Q: How do I make a 300×300 photo under 100 KB? A: Enter width 300, height 300 and target 100, then choose the photo. It is centre-cropped to 300×300 and compressed below 100 KB. Teletalk and BCS guides are linked below.
+- Q: Are my photos uploaded to a server? A: No. Compression runs in your browser. IWantTool does not receive your photo, and the privacy line shows 0 KB sent to a server.
+- Q: Which is better for a form photo, JPG or PNG? A: JPG is usually better for form photos because it reaches 20, 50 or 100 KB with a clearer face. PNG suits signatures and sharp text but is often too large.
+- Q: Can I compress several images at once? A: Yes. Select up to 10 images and the same settings apply to each. Download them individually or all together.
+- Q: Why is my compressed image blurry? A: The KB target may be too small for the pixel size, or the original may be low quality. Use the largest target allowed and the clearest original available.
+
+### QR Code Generator Free — No Sign Up, Never Expires
+URL: https://iwanttool.com/qr-generator/
+Create a free static QR code for your shop, link or Wi-Fi. No sign-up, never expires, download PNG up to 2048 px.
+- Q: Does this QR code expire? A: No. It is a static QR code with your link inside it, so it works as long as the link works.
+- Q: What size should I download for print? A: 1024 px suits most posters. Choose 2048 px for large prints.
+- Q: Can I make a QR code for my shop? A: Yes — paste your shop page or location link, generate, download and print it.
+- Q: Can I change the link after printing the QR code? A: No. The link is written inside the static code itself, so changing the destination means generating and printing a new QR code.
+- Q: Can I make a QR code for Wi-Fi? A: Yes, but you must type the exact Wi-Fi format yourself, including network name and password. Remember that anyone who scans it can see that password, so only share it with people you trust.
+- Q: Can I add my logo or colours to the QR code? A: Not with this tool — it creates plain black-on-white codes for reliable scanning. Editing the image afterwards can break the code, so test carefully if you change it.
+
+### Strong Password Generator — Random & Secure
+URL: https://iwanttool.com/password-generator/
+Generate a strong random password in your browser with Web Crypto. Choose length and character types, copy instantly, nothing is sent anywhere.
+- Q: What is a strong password length? A: 16 characters or more, with uppercase, lowercase, numbers and symbols.
+- Q: Is this password generator safe? A: Yes. Passwords are created in your browser with Web Crypto and are never sent anywhere.
+- Q: Should I reuse this password? A: No. Generate a fresh one for every account and save them in a password manager.
+- Q: How long should my email or banking password be? A: Use 20 characters or more with all character types for email, banking and other important accounts, and protect them with two-step verification as well.
+- Q: Is my generated password stored anywhere? A: No. It is created in your browser and is not sent or stored by IWantTool, so save it in your password manager before closing the page.
+- Q: What if a website rejects symbols in my password? A: Untick Symbols, increase the length to 20 characters or more, and generate again. A longer letters-and-numbers password can still be very strong.
+
+### Merge PDF Online Free — Combine PDF Files
+URL: https://iwanttool.com/merge-pdf/
+Merge multiple PDF files into one in your browser. No sign-up, no watermark, files never leave your device.
+- Q: How do I merge PDF files for a job application? A: Select your certificate PDFs in order, press Merge PDFs, then download one combined file ready to upload.
+- Q: Is there a watermark or file limit? A: No watermark and no sign-up. The only limit is your device memory, so very large files may be slow on older phones.
+- Q: Are my PDFs uploaded to a server? A: No. Merging happens in your browser. Only the PDF library downloads from the internet the first time.
+- Q: Can I change the file order after selecting? A: Not inside this tool. Files merge in the order you select them, so if the order is wrong, clear your selection and pick the files again in the correct order. Numbering file names first, like 01, 02, 03, makes this much easier.
+- Q: Can I merge only some pages from each PDF? A: Not directly, because this tool copies whole documents. First extract the pages you need from each file with Split PDF, then merge those smaller PDFs here in the order you want them to appear.
+- Q: Why is the merged PDF so large? A: Merging adds documents together, so the result is roughly the size of all files combined, especially with scanned pages. Remove unneeded pages with Split PDF, or run the result through Compress PDF, though scanned images shrink only slightly.
+
+### JPG to PDF Converter Free — Image to PDF Online
+URL: https://iwanttool.com/jpg-to-pdf/
+Convert JPG and PNG images to a PDF in your browser. Free, no sign-up, photos never leave your device.
+- Q: How do I convert JPG to PDF on mobile? A: Tap the box, choose your photos, keep A4 selected, press Create PDF and download. It all runs in your phone browser.
+- Q: Can I put several photos in one PDF? A: Yes. Select multiple images and each becomes one page in the order you picked them.
+- Q: Are my photos uploaded anywhere? A: No. The PDF is built in your browser. Only the PDF library downloads from the internet the first time.
+- Q: Which image formats can I convert to PDF? A: JPG and PNG work directly. Other formats your browser can open, such as WebP, are converted to JPG automatically. HEIC photos may not open in some browsers, so convert those to JPG first with Image Converter.
+- Q: Should I choose A4 or Fit image? A: Choose A4 for printing and most official form uploads, since it is the standard page size. Choose Fit image when you want each page to match the photo's exact shape with no white borders, for example for screenshots or wide images.
+- Q: Why is my PDF too large, and how do I shrink it? A: The PDF is roughly the size of your photos combined, and camera photos are heavy. Compress each image first with Image Compress, then convert again. You can also try Compress PDF afterwards, but scanned-style pages shrink only a little.
+
+### Image Resizer Online Free — Resize Image to Exact Pixels
+URL: https://iwanttool.com/image-resize/
+Free image resizer online: resize image to exact pixels like 300x300 for forms, signatures and profiles. No sign-up, files stay on your device.
+- Q: How do I resize an image to 300x300? A: Choose the photo, type 300 in both the width and height boxes, press Resize Image, and download. If the photo is not already square, crop it to a square first; otherwise forcing the shape may stretch your face.
+- Q: Will my photo look stretched after resizing? A: Not if the new shape matches the old one or aspect ratio stays ticked. Stretching happens only when width and height are forced into a different proportion, such as a wide photo squeezed into a square. Cropping to the target shape first prevents it.
+- Q: Will resizing also reduce the file size in KB? A: Usually yes, because fewer pixels generally means a smaller file. But format and picture detail matter, so a resized image can still exceed a KB limit. If it does, run the resized file through an image compressor as the final step.
+- Q: Is this image resizer online free, without sign-up? A: Yes. Resizing here is free, with no account or sign-in needed and no watermark on the downloaded picture. The result is ready to use on forms, profiles, and websites straight away.
+- Q: Is my image uploaded to a server? A: No. Resizing happens inside your browser on your phone or computer, and the image is not sent to our server. That is safer for personal photos and signatures, which you should still share only with whoever actually needs them.
+- Q: What if my signature is not exactly 300×80? A: Crop tightly around the signature, removing empty margins, then set width 300 and height 80, unticking aspect ratio only if the form insists on exact pixels. If letters look squeezed in the preview, adjust the crop instead of forcing it.
+
+### Word Counter Online — Count Words & Characters
+URL: https://iwanttool.com/word-counter/
+Count words, characters, sentences and reading time as you type. Free online word counter, text stays in your browser.
+- Q: How many words are in a page? A: A typical single-spaced page holds about 500 words and a double-spaced page about 250, depending on font and margins. Paste your text here for an exact count instead of estimating.
+- Q: Does it count characters with spaces? A: Yes, both counts are shown side by side: characters with spaces and characters without spaces, since application forms, captions and advertisements ask for different ones.
+- Q: How is reading time calculated? A: Words are divided by 200 words per minute, a typical adult reading speed. It is an estimate: reading aloud, technical material or a second language usually takes longer.
+- Q: How are words, sentences and paragraphs counted? A: A word is any group of characters separated by spaces. Sentences end with a full stop, question mark, exclamation mark or danda, and paragraphs are separated by a blank line.
+- Q: Can I count words in Bangla or other languages? A: Yes. Words are separated by spaces in Bangla, Hindi and most languages, so the word and character counts work the same. Sentence counting also recognises the Bengali danda.
+- Q: Is my text saved or sent anywhere? A: No. Counting happens in your browser and nothing is uploaded or stored on a server. The other side of that privacy is that refreshing the page clears the box, so keep your own copy.
+
+### Age Calculator Online — Exact Age from Date of Birth
+URL: https://iwanttool.com/age-calculator/
+Calculate exact age in years, months and days from date of birth. Free age calculator for job forms, in your browser.
+- Q: How do I calculate exact age for a job form? A: Enter your certificate date of birth, set Age on date to the closing date named in the circular, and read the years, months and days. Compare that result with the age limit in the notice, including any relaxation that applies to you.
+- Q: Why does the closing date matter? A: Most circulars count age on a fixed date, often the last application date, not on the day you apply. If your birthday falls between today and that date, your counted age changes, so checking on the correct date prevents a rejected application.
+- Q: How old am I if I was born on 29 February? A: Your total days lived is always exact, leap years included. In a non-leap year there is no 29 February, so the next-birthday count here rolls over to 1 March. Offices can treat the official birthday differently, so for legal or eligibility questions, follow the rule stated in your notice or document.
+- Q: What does total days lived mean? A: It is the number of whole days between your date of birth and the Age on date, counting every leap day in between. Some forms and fun milestones use it, and it is also a good cross-check: if total days looks wrong, one of the two dates was probably typed incorrectly.
+- Q: Can I calculate age on a future or past date? A: Yes. Set Age on date to any date after the date of birth — a future closing date, an exam date, or a past date when an event happened. If the date you pick is before the birth date, the calculator asks you to correct it instead of guessing.
+- Q: Is my date of birth stored anywhere? A: No. The calculation happens in your browser on your phone or computer, and nothing is uploaded or saved on a server. There is no sign-up, so the date you type is never linked to an account.
+
+### EMI Calculator Online — Loan Monthly Payment
+URL: https://iwanttool.com/emi-calculator/
+Calculate loan EMI, total interest and total payment from amount, rate and years. Free EMI calculator in your browser.
+- Q: How is EMI calculated? A: EMI uses the reducing-balance formula with the monthly interest rate and the number of monthly payments. Interest is charged only on the balance still owed, so the interest part shrinks each month while the principal part grows, and the EMI itself stays the same.
+- Q: Is a longer loan term better? A: It lowers the monthly payment, which can help cash flow, but total interest rises because you borrow for longer. A longer term is only better if the lower EMI is truly needed; otherwise the shortest term you can comfortably afford usually costs least overall.
+- Q: Does this EMI calculator include bank fees? A: No. Processing fees, insurance and other charges are extra and differ by lender, so they are not included here. Ask each lender for every fee in writing and add it to the total interest when you compare offers.
+- Q: What happens if the interest rate is 0%? A: Then there is no interest to calculate, and the calculator simply divides the loan amount by the number of months. For example, 120,000 over 2 years at 0% is 5,000 a month. Check whether fees still apply, because a 0% offer can carry other charges.
+- Q: Can I enter a term like 18 months? A: Yes, enter it in years: 18 months is 1.5 years, and 30 months is 2.5 years. The calculator converts years to monthly payments for you. If a lender quotes a term in months, divide by 12 before typing it here.
+- Q: Is my loan information stored? A: No. The calculation happens in your browser, and the amount, rate and term you type are not uploaded or saved on a server. There is no sign-up, so you can test offers privately before talking to a lender.
+
+### BMI Calculator Online — Check Your Body Mass Index
+URL: https://iwanttool.com/bmi-calculator/
+Calculate your BMI from height and weight and see the healthy range. Free BMI calculator in your browser.
+- Q: What is a healthy BMI? A: For most adults, 18.5 to 24.9 is considered the healthy range, and this calculator shows what that range means in kilograms for your height. Risk can rise earlier for South Asian adults, so a doctor may advise action below 25; ask if you are unsure.
+- Q: Is BMI accurate for everyone? A: No. It does not separate muscle from fat and does not apply well to athletes, pregnant women, children or older adults. Treat it as a screening guide, and let a doctor judge your health with waist size, blood tests and history as well.
+- Q: How much weight should I lose to reach a healthy BMI? A: Compare your weight with the healthy range shown for your height: the gap to the top of that range is a rough first target. Aim for slow, steady change with food and activity you can maintain, and get medical advice before any strict diet, especially if you take medication.
+- Q: Why did my BMI change when my weight barely moved? A: Because height is squared in the formula, even a 1 cm difference in the height you enter shifts the result, and daily water and food changes move weight too. Enter the same measured height each time and follow the trend over weeks, not single days.
+- Q: Can I use feet, inches or pounds here? A: This calculator takes centimetres and kilograms only, so convert first: 5 feet 7 inches is about 170 cm, and 143 pounds is about 65 kg. Our unit converter handles length and weight conversions, then come back and enter the metric numbers.
+- Q: Are my height and weight stored? A: No. The calculation happens in your browser and nothing is uploaded or saved on a server. There is no sign-up, so your measurements are never linked to an account or shared.
+
+### Percentage Calculator — Percent Increase & Change
+URL: https://iwanttool.com/percentage-calculator/
+Calculate percentages, percent increase and percentage change instantly. Free percentage calculator in your browser.
+- Q: How do I calculate exam percentage? A: Choose X is what percent of Y, enter marks obtained as X and total marks as Y. For example, 450 out of 600 gives 75%. Use the same method for one subject or the full total, as long as X and Y match.
+- Q: How is percentage change calculated? A: Subtract the old value from the new value, divide by the old value, and multiply by 100. A rise gives a positive answer and a fall gives a negative one. Here X is the old value and Y is the new value, so order matters.
+- Q: What is 20% of 500? A: It is 100, because 20 ÷ 100 × 500 = 100. Choose What is X% of Y with X as 20 and Y as 500 to see the same answer with the formula, and change either number to test discounts or tips.
+- Q: Why is +20% then −20% not back to the start? A: Because each percent is taken from a different base. Starting at 100, +20% gives 120, and −20% of 120 is 24, leaving 96. To return from 120 to 100 you need a fall of about 16.7%, which the percentage change mode will show you.
+- Q: What is the difference between percent and percentage points? A: Percentage points measure the simple gap between two percentages: 10% to 12% is a rise of 2 percentage points. In relative terms that same move is a 20% increase, because 2 is 20% of 10. Reports often mix these, so check which one is meant.
+- Q: Can percentages be more than 100? A: Yes. If X is bigger than Y, X is what percent of Y gives more than 100%, and growth can exceed 100% too — doubling is +100%. A discount, however, cannot sensibly pass 100%, because that would make the price negative.
+
+### Image Converter — JPG PNG WebP Online Free
+URL: https://iwanttool.com/image-converter/
+Convert images between JPG, PNG and WebP in your browser. Free image converter, no sign-up, files stay on your device.
+- Q: How do I convert PNG to JPG? A: Choose the PNG, keep JPG selected in Convert to, press Convert Image and download. Any transparent parts become white, and the photo file is usually much smaller.
+- Q: JPG, PNG or WebP — which should I use? A: JPG for photographs and form uploads, PNG for screenshots, signatures and transparency, and WebP for the smallest website files. If a form names a format, always follow the form.
+- Q: Does converting change the size or quality of my image? A: Pixel dimensions stay exactly the same. JPG and WebP are saved at high quality, so the result looks like the original, but converting a JPG to PNG cannot bring back detail already lost.
+- Q: Why did my transparent logo get a white background? A: Because it was converted to JPG, which cannot store transparency, so transparent areas are filled with white. Convert to PNG or WebP instead to keep the transparent background.
+- Q: Can I convert several images at once, or shrink to a KB target? A: Not here: this tool converts one image at a time and does not resize or target a KB size. For a size limit, convert first, then use our Image Compress tool.
+- Q: Are my images uploaded anywhere? A: No. Conversion happens in your browser with Canvas and the privacy line shows 0 KB sent to a server. Personal photos and documents stay on your device.
+
+### Case Converter Online — Uppercase Lowercase Title Case
+URL: https://iwanttool.com/case-converter/
+Convert text to UPPERCASE, lowercase, Title Case, Sentence case and more. Free case converter in your browser.
+- Q: How do I convert uppercase to lowercase? A: Paste the text into the box and press lowercase. Every letter becomes small at once, ready to copy — useful for email addresses, usernames and text typed with Caps Lock on.
+- Q: What is Title Case, and how is it different from Capitalize Each Word? A: Title Case capitalises main words but keeps small words like of, and and the lowercase in the middle, as headings usually do. Capitalize Each Word capitalises every word without exception.
+- Q: What does Sentence case do? A: It lowercases everything, then capitalises the first letter of the text and after each full stop, question mark or exclamation mark. Names and abbreviations may need their capitals restored by hand.
+- Q: Will converting change my numbers, punctuation or line breaks? A: No. Only letters change size. Numbers, punctuation, spaces and line breaks stay exactly as you pasted them, so lists and addresses keep their layout.
+- Q: Does it work for Bangla and other languages? A: It works for languages with capital letters, such as English, Spanish and Indonesian. Bangla script has no uppercase or lowercase, so Bangla text correctly stays unchanged.
+- Q: Is my text sent anywhere? A: No. Conversion happens in your browser and nothing is uploaded or stored. Names, addresses and drafts stay on your device; refreshing the page clears the box.
+
+### Split PDF Online Free — Extract PDF Pages
+URL: https://iwanttool.com/split-pdf/
+Split a PDF and extract the pages you need in your browser. Free, no sign-up, file never leaves your device.
+- Q: How do I extract one page from a PDF? A: Choose the PDF, type just that page number, for example 4, press Extract Pages and download.
+- Q: Can I extract several page ranges at once? A: Yes. Write them with commas, like 1-2, 5-6, 9, and they come out in the order you wrote.
+- Q: Is my PDF uploaded to a server? A: No. Splitting happens in your browser. Only the PDF library downloads from the internet the first time.
+- Q: Can I split a PDF into separate files, one per page? A: Not in one step. This tool extracts the pages you list into a single new PDF. To get individual pages as separate files, run the tool once per page, or convert pages to images with PDF to JPG instead.
+- Q: How do I delete pages from a PDF? A: Extract the pages you want to keep and leave out the ones you want gone. For example, to remove page 3 from a five-page PDF, type 1-2, 4-5 and download the new file without that page.
+- Q: What happens if I type a page number that does not exist? A: That page is ignored, and the result tells you which entries were outside the range. The tool shows the total page count when you choose the file, so you can check your numbers before extracting.
+
+### Color Picker Online — HEX to RGB Converter
+URL: https://iwanttool.com/color-picker/
+Pick any color and get HEX, RGB and HSL codes with shades. Free online color picker in your browser.
+- Q: How do I convert HEX to RGB? A: Type the HEX code, for example #16a34a, and the RGB value appears instantly below the picker.
+- Q: What are the shades below for? A: They are lighter and darker versions of your color, handy for backgrounds, hover states and borders that match.
+- Q: Can I use these colors commercially? A: Yes. Color codes themselves are free to use in posters, websites and products.
+- Q: What is the difference between HEX, RGB and HSL? A: They describe the same color in different ways. HEX is the compact code websites and design apps use most, RGB lists red, green and blue amounts for documents and slides, and HSL separates hue from lightness, which makes matching shades easier to plan.
+- Q: How do I get a lighter or darker version of a color? A: Use the swatch row under the picker: the left swatches are tints mixed toward white and the right ones are shades mixed toward black. Click any swatch to see its HEX, RGB and HSL codes and copy the one you need.
+- Q: Why does my color look different on my phone and in print? A: Screens differ in brightness and calibration, and printers use CMYK ink instead of screen light, so exact matches are rare. Check important designs on more than one screen and ask for a printed proof before a large print run.
+
+### PDF to JPG Converter Free — Convert PDF Pages to Images
+URL: https://iwanttool.com/pdf-to-jpg/
+Convert PDF pages to JPG images free in your browser. No sign-up, no upload, private documents stay on your device.
+- Q: How do I convert a PDF to JPG for free? A: Choose the PDF above, pick quality and press Convert. Every page becomes a downloadable JPG, free with no sign-up.
+- Q: Will the JPG quality be good enough to read? A: Yes. High quality renders pages at two times size and Print at three times, so small text stays sharp. Normal quality is enough for most forms.
+- Q: Are my PDF files uploaded anywhere? A: No. Pages are rendered in your browser and never sent to a server.
+- Q: Can I convert only one page of a PDF? A: The tool converts every page, but you only download the page you need. For a very long PDF, split out the required pages first so conversion stays fast.
+- Q: Which quality should I choose, Normal, High or Print? A: Normal suits quick sharing and small form limits, High is the balanced default for certificates and documents, and Print is best when the JPG will be printed or zoomed in.
+- Q: Will the JPG keep clickable links and selectable text? A: No. A JPG is only a picture of the page, so links, bookmarks and selectable text do not carry over. Keep the original PDF if you need those features.
+
+### Rotate PDF Online Free — Fix Upside Down PDF Pages
+URL: https://iwanttool.com/rotate-pdf/
+Rotate PDF pages permanently free in your browser. Fix sideways or upside-down scanned PDFs, no sign-up, no upload.
+- Q: How do I fix an upside-down scanned PDF? A: Choose the PDF, select 180 degrees, leave pages blank to rotate all, then download the fixed file.
+- Q: Can I rotate only one page? A: Yes. Type the page number, or a range like 2-4, in the pages box. Other pages stay unchanged.
+- Q: Is the rotation permanent? A: Yes. The rotation is saved inside the PDF, so it opens correctly in every viewer and form upload.
+- Q: Does rotating a PDF reduce its quality? A: No. The tool changes the rotation setting inside the file instead of redrawing pages, so text and images keep their original quality.
+- Q: Can I rotate different pages by different angles at once? A: Not in one run — one angle applies to the pages you list. Download the result, then run it again with another angle for the remaining pages.
+- Q: Does this change my original PDF file? A: No. Your original stays untouched on your device and you download a separate rotated copy, so you can retry with a different angle if needed.
+
+### Crop Image Online Free — Crop Photo to Square or Wide
+URL: https://iwanttool.com/image-crop/
+Crop images free in your browser. Square profile, wide cover or free crop with drag selection, no sign-up, no upload.
+- Q: How do I crop a photo to a square for a profile picture? A: Choose the image, select Square 1:1, drag the box so your face is centred with a little space above the head, then press Crop Image and download the JPG.
+- Q: Does cropping reduce image quality? A: The selected area keeps its original pixels, so a large crop stays sharp. The file is re-saved as a high-quality JPG, which changes the data slightly but is not normally visible. Quality only drops noticeably if the crop is small and shown large, or if you compress it heavily afterwards.
+- Q: Can I crop a photo for a Facebook cover or a video thumbnail? A: Yes. Choose Wide 16:9, keep faces and text near the middle so nothing important sits at the edges, and download. The same shape suits YouTube thumbnails and presentation slides.
+- Q: What format is the cropped image downloaded in? A: Always JPG. That suits photos, profile pictures and form uploads, but it does not keep transparency, so a transparent PNG logo will gain a solid background.
+- Q: Can I crop to exact pixels, like 300×300? A: Not by typing numbers here. Crop to Square 1:1, check the pixel size shown under the preview, and if it is not exact, set 300×300 in our Image Resize tool afterwards.
+- Q: Are my photos uploaded to a server? A: No. Cropping happens on a canvas in your browser and the privacy line shows 0 KB sent. Personal photos, documents and signatures stay on your device; only the download is saved, by you.
+
+### Unit Converter Online — cm to Inch, kg to Pound
+URL: https://iwanttool.com/unit-converter/
+Convert length, weight, temperature and area units free. cm to inch, kg to pound, Celsius to Fahrenheit, katha to square feet.
+- Q: How many centimetres are in one inch? A: Exactly 2.54 cm. Choose Length, from inch to centimetre, and enter 1 to see it.
+- Q: How do I convert kg to pounds? A: Choose Weight, from kilogram to pound. One kilogram is about 2.20462 pounds.
+- Q: What is one katha in square feet? A: In Bangladesh one katha is about 720 square feet, and one shotangsho is about 435.6 square feet. Always confirm with your land documents.
+- Q: How do I convert my height from centimetres to feet and inches? A: Choose Length, from centimetre to foot. For example, 170 cm is 5.58 feet; the 0.58 part × 12 is about 7 inches, so the height is roughly 5 feet 7 inches.
+- Q: What is 100 °F in Celsius? A: About 37.8 °C. Choose Temperature, from Fahrenheit to Celsius, and enter 100. The formula is (°F − 32) × 5/9.
+- Q: How many shotangsho are in one katha, and katha in one acre? A: One katha of about 720 square feet is roughly 1.65 shotangsho. One acre is about 60.5 katha. Land definitions vary by region, so always confirm with your documents.
+
+### Discount Calculator — Percent Off & Sale Price
+URL: https://iwanttool.com/discount-calculator/
+Calculate discount sale price and savings free. Percent off calculator with optional tax or VAT after discount.
+- Q: How do I calculate a 20% discount? A: Enter the price and 20 as the percent. On 1,000 the sale price is 800 and you save 200.
+- Q: Is tax added before or after discount? A: Usually after. Enter the tax percent here and it is applied to the discounted price.
+- Q: Can I use this for any currency? A: Yes. The math is the same for taka, rupees, dollars or any other currency.
+- Q: How do I find the discount percent from the sale price? A: Subtract the sale price from the original price, divide by the original price, then multiply by 100. For example, 1,000 reduced to 750 is (250 ÷ 1,000) × 100 = 25% off.
+- Q: What does 50% off plus an extra 10% really mean? A: The second discount applies to the already reduced price, not the original. On 1,000, 50% off gives 500, and an extra 10% gives 450, so you save 55% in total, not 60%.
+- Q: Why is my result slightly different from the shop bill? A: Shops may round each item, add delivery or service charges, or apply tax by different rules. This calculator rounds to two decimal places and applies tax after the discount, so small differences can appear.
+
+### JSON Formatter Online — Validate & Beautify JSON
+URL: https://iwanttool.com/json-formatter/
+Format, validate and minify JSON free in your browser. Pretty print JSON with error position, no upload, no sign-up.
+- Q: How do I check if my JSON is valid? A: Paste it and press Validate. You will see a success message or the error position to fix.
+- Q: What is the difference between format and minify? A: Format adds indentation for reading. Minify removes spaces to make the file smaller for production.
+- Q: Is my JSON sent to a server? A: No. Formatting and validation happen in your browser only.
+- Q: Why does my JSON say invalid when it looks fine? A: The usual causes are a trailing comma, single quotes instead of double quotes, comments, or unquoted keys. Standard JSON allows none of these. The error position shows where the parser stopped.
+- Q: Can I format a large JSON file here? A: You paste the text rather than upload a file. Large pasted blocks work, but extremely large JSON, many megabytes, can slow the browser tab. Nothing is uploaded to a server.
+- Q: Does formatting change my data? A: No, formatting only changes spacing and indentation. Values stay the same, though numbers may print differently, for example 1.0 becomes 1, and duplicate keys keep only the last value.
+
+### Base64 Encode Decode Online — Free Converter
+URL: https://iwanttool.com/base64/
+Encode text to Base64 or decode Base64 to text free in your browser. Unicode safe, no upload, no sign-up.
+- Q: How do I decode Base64 text? A: Paste the Base64 string and press Decode. The original text appears below.
+- Q: Does it support Bangla or Hindi text? A: Yes. Text is encoded as UTF-8 first, so Bangla, Hindi and emoji survive the round trip.
+- Q: Is Base64 secure like a password? A: No. Base64 is only an encoding format. Anyone can decode it, so do not use it to hide secrets.
+- Q: Why does Base64 text end with equals signs? A: Equals signs are padding. Encoding works in groups of 3 bytes becoming 4 characters, and padding fills the final group when the input length is not a multiple of 3.
+- Q: Why is the encoded text longer than my original? A: Every 3 bytes become 4 Base64 characters, so the output grows by about 33 percent. That extra size is the cost of representing data with only safe text characters.
+- Q: Can I encode an image or file here? A: No, this tool encodes and decodes text only. Images embedded in web pages use Base64 data URIs, but creating those needs a file encoder; pasting binary data here will not work.
+
+### Random Number Generator — Pick Numbers 1-100
+URL: https://iwanttool.com/random-number-generator/
+Generate fair random numbers free. Lottery picker and random number generator with no-repeat option, in your browser.
+- Q: How do I pick a random number between 1 and 100? A: Set minimum 1, maximum 100, count 1, and press Generate.
+- Q: Can I generate numbers without repeats? A: Yes. Tick No repeats and every number in the list will be different.
+- Q: Are the numbers truly random? A: Yes. They use the browser crypto random generator, the same source used for secure passwords.
+- Q: How do I pick a giveaway or raffle winner fairly? A: Number every entry in a fixed list, announce the range and rules before drawing, then generate one number live in front of your audience or on a recording. Keeping the entry list unchanged afterwards is what makes the result believable.
+- Q: Can I generate negative numbers or a dice roll? A: Yes. Set a negative minimum such as -10 and maximum 10 for temperatures or game scores. For a standard dice, use minimum 1, maximum 6 and count 1; for two dice, set count 2 and leave repeats allowed.
+- Q: Why did the same number come up twice in a row? A: Each generation is independent, so repeats happen naturally, especially in a small range like 1 to 6. It does not mean the generator is stuck. Tick No repeats if your draw needs every number to be different.
+
+### Slug Generator Online — URL Slug Creator
+URL: https://iwanttool.com/slug-generator/
+Create clean SEO friendly URL slugs from any title free. Lowercase hyphen slug generator in your browser, no sign-up.
+- Q: What makes a good URL slug? A: Short, lowercase, hyphen-separated words that describe the page, without dates or stop-word clutter.
+- Q: Can a slug contain Bangla letters? A: Browsers encode them into long unreadable codes, so use English or Roman Bangla for clean shareable links.
+- Q: Should I change an old slug? A: Avoid it if the page already ranks or is shared. Changing a URL breaks old links unless you redirect.
+- Q: How long should a URL slug be? A: Three to six meaningful words is a good target. Short slugs are easier to share, type and remember, and they rarely get cut off in messages or search results. Remove filler words, but keep the main keyword that describes the page.
+- Q: Should I use hyphens or underscores in a slug? A: Use hyphens. Search engines read hyphens as word separators, so best-budget-phone is understood as three words, while underscores join words together. This generator always produces hyphen-separated slugs, which is the standard for readable URLs.
+- Q: What happens to special characters and accents? A: Accented letters become plain Latin letters, so café becomes cafe. The & symbol becomes the word and, apostrophes are removed, and other punctuation turns into hyphens or disappears, leaving a clean lowercase slug you can paste anywhere.
+
+### Compress Image to 20KB Online Free — JPG & PNG Under 20KB
+URL: https://iwanttool.com/image-compress/to-20kb/
+Compress image to 20KB online free. Reduce JPG or PNG photos below 20KB for signatures, exam forms and job applications, safely in your browser today, free.
+- Q: Will my image be exactly 20KB? A: No — it will be just under 20KB, which is what forms actually require. The tool finds the highest quality that fits below the limit, so the result might be 17KB or 19KB depending on the picture.
+- Q: Is my photo uploaded to a server? A: No. Compression happens entirely in your browser on your own device, so your photo or signature never leaves your phone or computer.
+- Q: Why does my signature look blurry at 20KB? A: 20KB holds very little detail, so shadows, grey paper and large dimensions waste the budget. Crop tightly to the signature, use dark ink on white paper, and retake it in bright, even light for a sharper result.
+
+### Compress Image to 50KB Online Free — Photo Under 50KB
+URL: https://iwanttool.com/image-compress/to-50kb/
+Compress image to 50KB online free. Shrink JPG and PNG photos under 50KB for admission, exam and ID uploads, privately in your own browser window today.
+- Q: Can I compress a PNG photo to 50KB? A: Yes. You can add a PNG, and the tool converts it to JPG, which reaches 50KB with much better quality than PNG can at this size. Transparent backgrounds become white.
+- Q: Will the photo still be accepted for ID or admission? A: In most cases yes, if the face is large, sharp and well lit in the original. Check the preview at full size; if the face looks soft, crop tighter and compress again from the original.
+- Q: Does this tool store my image? A: No. The image is processed locally in your browser and is never sent to or stored on a server.
+
+### Compress JPG to 100KB Online Free — JPG Under 100KB
+URL: https://iwanttool.com/image-compress/to-100kb/
+Compress JPG to 100KB online free. Reduce JPG photo size below 100KB for forms, email and websites while keeping sharp detail, right in your browser now.
+- Q: How much quality will I lose at 100KB? A: Usually very little for a normal photo. Portraits and product shots stay clear; only very detailed scenes or tiny text show noticeable softening. The preview lets you judge before downloading.
+- Q: Can I use this for PNG or WebP images too? A: Yes, you can add PNG or WebP files and they will be converted to a JPG under 100KB. Transparency is flattened onto a white background.
+- Q: Why is my result 82KB instead of exactly 100KB? A: Quality settings move in steps, so the best setting under the limit may land below 100KB. The next step up would exceed the limit, and forms only require being under it.
+
+### Compress PDF to 100KB Online Free — PDF Under 100KB
+URL: https://iwanttool.com/pdf-compress/to-100kb/
+Compress PDF to 100KB online free. Reduce PDF file size below 100KB for job, exam and admission forms, privately in your browser with no upload needed.
+- Q: Will my PDF definitely reach under 100KB? A: Text-based PDFs almost always do. Scanned PDFs may not reach 100KB while staying readable, especially with many pages — in that case rescan at 150 DPI in greyscale and compress again.
+- Q: Is it safe for certificates and ID documents? A: Yes. The PDF is processed in your browser and never uploaded, so your documents stay on your own device.
+- Q: Why did my scanned PDF get blurry? A: A scan is a photo of the page, so shrinking it to 100KB lowers image resolution. Stamps and small text soften first; a cleaner, tighter scan at moderate DPI gives a sharper result.
+
+### Reduce PDF Size to 1MB Online Free — PDF Under 1MB
+URL: https://iwanttool.com/pdf-compress/to-1mb/
+Reduce PDF size to 1MB online free. Compress large PDFs below 1MB for email, assignments and upload portals, privately in your browser, no sign-up needed.
+- Q: Will a large scanned PDF always fit under 1MB? A: Usually, but not always. A long colour scan at high DPI may stay above 1MB if pages must remain readable. Splitting it or rescanning at 150 DPI greyscale almost always solves it.
+- Q: Does compression make my text blurry or unsearchable? A: No. Real text stays as text and remains searchable; only embedded photos and scanned page images are recompressed.
+- Q: Are my documents uploaded anywhere? A: No. Compression runs locally in your browser, so reports and personal documents never leave your device.
+
+### Teletalk Govt Job Photo & Signature Size (300×300, 100KB) — Bangladesh
+URL: https://iwanttool.com/guides/bangladesh/teletalk-photo-size/
+Teletalk govt job photo size 300x300px under 100KB and signature 300x80px under 60KB. Resize and compress your photo and signature free, ready to upload.
+- Q: What is the Teletalk photo size for govt job applications? A: The standard size is 300 × 300 pixels, in colour, with a maximum file size of 100 KB.
+- Q: What is the Teletalk signature size? A: The signature image should be 300 × 80 pixels and no larger than 60 KB, signed with black ink on white paper.
+- Q: My photo is over 100 KB. What should I do? A: Resize it to 300 × 300 pixels first, then compress it. Most phone photos come down well under 100 KB at that pixel size without looking blurry.
+
+### BCS (BPSC) Photo & Signature Size — 300×300px, Max 100KB
+URL: https://iwanttool.com/guides/bangladesh/bcs-photo-signature-size/
+BCS application photo size 300x300px under 100KB and signature 300x80px under 60KB. Check BPSC colour photo rules and prepare both files free online today.
+- Q: What photo size does BPSC require for BCS? A: A colour photo of 300 × 300 pixels, maximum 100 KB, taken within the last 3 months.
+- Q: Can I use a black-and-white photo or wear sunglasses? A: No. BPSC requires a colour photo, and sunglasses are not allowed.
+- Q: What is the BCS signature size? A: 300 × 80 pixels, with a maximum file size of 60 KB.
+
+### IBPS Photo & Signature Size — 200×230px, 20–50KB JPG
+URL: https://iwanttool.com/guides/india/ibps-photo-signature-size/
+IBPS photo size 200x230px, 20-50KB JPG and signature 140x60px, 10-20KB JPG. Resize and compress both files free to match IBPS notification guidelines.
+- Q: What is the IBPS photo size and file size? A: Preferred dimensions are 200 × 230 pixels, JPG format, with a file size between 20 KB and 50 KB.
+- Q: My photo is only 12 KB. Is that acceptable? A: No. IBPS also has a minimum limit — a photo under 20 KB can be rejected. Re-export with less compression so it falls within 20–50 KB.
+- Q: Can I sign in capital letters for IBPS? A: No. Sign in your normal handwriting with black ink on white paper; capital-letter signatures are not accepted. The signature should be 140 × 60 pixels, 10–20 KB JPG.
+
+### PAN Card Photo & Signature Size — Protean (NSDL) Guidelines
+URL: https://iwanttool.com/guides/india/pan-card-photo-size/
+PAN card photo size 3.5x2.5cm, max 20KB and signature 2x4.5cm, max 10KB at 200 DPI. Prepare Protean PAN application images free, ready to upload today.
+- Q: What is the PAN card photo size for Protean? A: 3.5 × 2.5 cm at 200 DPI, colour JPEG, maximum 20 KB under the strict DSC limit (the eSign guide mentions 50 KB). That works out to roughly 197 × 276 pixels, calculated from the DPI — Protean does not publish an official pixel size.
+- Q: What is the PAN signature size? A: 2 × 4.5 cm at 200 DPI, maximum 10 KB — approximately 354 × 157 pixels by calculation.
+- Q: Are UTIITSL limits the same as Protean's? A: Not necessarily. UTIITSL may apply different upload limits, so check the guidelines on the portal where you file your application.
+
+### CPNS Pas Foto Size — Red Background, Max 200KB JPG (SSCASN/BKN)
+URL: https://iwanttool.com/guides/indonesia/cpns-photo-size/
+CPNS pas foto size: red-background JPG, generally max 200KB, 4x6cm ratio for SSCASN. Check your instansi announcement, then prepare your photo free online.
+- Q: What is the CPNS pas foto size? A: Generally a red-background pas foto in JPG format with a 4 × 6 cm ratio (about 472 × 709 pixels at 300 DPI) and a maximum file size of 200 KB, depending on the agency. BKN does not set one single pixel size.
+- Q: Is there a minimum file size? A: Some agencies set a minimum of around 80–100 KB, so a file that is too small can also be rejected. Check your agency's announcement.
+- Q: Is the pas foto always required to be uploaded? A: Not always — in recent general CPNS selections, a pas foto upload may not be requested at the initial stage. The final requirements are in the agency announcement and the SSCASN upload window.
+
+### WEBP to JPG Converter Online Free — Convert WEBP to JPG
+URL: https://iwanttool.com/image-converter/webp-to-jpg/
+Convert WEBP to JPG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the JPG file in seconds.
+- Q: How do I convert WEBP to JPG online free? A: Choose your WEBP image above, press Convert to JPG, then download. It is free, needs no account, and works on phone and computer.
+- Q: Will converting WEBP to JPG reduce quality? A: JPG compression removes a little detail to shrink the file. At the quality this tool uses, photos still look clean on screen and in forms; keep your original if you may edit later.
+- Q: Are my images uploaded anywhere? A: No. Conversion happens in your browser with Canvas on your own device, so personal photos and documents never leave your phone or computer.
+
+### JPG to WEBP Converter Online Free — Convert JPG to WEBP
+URL: https://iwanttool.com/image-converter/jpg-to-webp/
+Convert JPG to WEBP online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the WEBP file in seconds.
+- Q: How do I convert JPG to WEBP online free? A: Choose your JPG image above, press Convert to WEBP, then download. It is free, needs no account, and works on phone and computer.
+- Q: Will converting JPG to WEBP reduce quality? A: The conversion itself is lossless from the pixels your browser reads, so the picture looks the same. Any quality already lost in the original file cannot come back.
+- Q: Are my images uploaded anywhere? A: No. Conversion happens in your browser with Canvas on your own device, so personal photos and documents never leave your phone or computer.
+
+### PNG to JPG Converter Online Free — Convert PNG to JPG
+URL: https://iwanttool.com/image-converter/png-to-jpg/
+Convert PNG to JPG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the JPG file in seconds.
+- Q: How do I convert PNG to JPG online free? A: Choose your PNG image above, press Convert to JPG, then download. It is free, needs no account, and works on phone and computer.
+- Q: Will converting PNG to JPG reduce quality? A: JPG compression removes a little detail to shrink the file. At the quality this tool uses, photos still look clean on screen and in forms; keep your original if you may edit later.
+- Q: Are my images uploaded anywhere? A: No. Conversion happens in your browser with Canvas on your own device, so personal photos and documents never leave your phone or computer.
+
+### JPG to PNG Converter Online Free — Convert JPG to PNG
+URL: https://iwanttool.com/image-converter/jpg-to-png/
+Convert JPG to PNG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the PNG file in seconds.
+- Q: How do I convert JPG to PNG online free? A: Choose your JPG image above, press Convert to PNG, then download. It is free, needs no account, and works on phone and computer.
+- Q: Will converting JPG to PNG reduce quality? A: The conversion itself is lossless from the pixels your browser reads, so the picture looks the same. Any quality already lost in the original file cannot come back.
+- Q: Are my images uploaded anywhere? A: No. Conversion happens in your browser with Canvas on your own device, so personal photos and documents never leave your phone or computer.
+
+### PNG to WEBP Converter Online Free — Convert PNG to WEBP
+URL: https://iwanttool.com/image-converter/png-to-webp/
+Convert PNG to WEBP online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the WEBP file in seconds.
+- Q: How do I convert PNG to WEBP online free? A: Choose your PNG image above, press Convert to WEBP, then download. It is free, needs no account, and works on phone and computer.
+- Q: Will converting PNG to WEBP reduce quality? A: The conversion itself is lossless from the pixels your browser reads, so the picture looks the same. Any quality already lost in the original file cannot come back.
+- Q: Are my images uploaded anywhere? A: No. Conversion happens in your browser with Canvas on your own device, so personal photos and documents never leave your phone or computer.
+
+### WEBP to PNG Converter Online Free — Convert WEBP to PNG
+URL: https://iwanttool.com/image-converter/webp-to-png/
+Convert WEBP to PNG online free in your browser. No sign-up, no watermark, and your image never leaves your device. Download the PNG file in seconds.
+- Q: How do I convert WEBP to PNG online free? A: Choose your WEBP image above, press Convert to PNG, then download. It is free, needs no account, and works on phone and computer.
+- Q: Will converting WEBP to PNG reduce quality? A: The conversion itself is lossless from the pixels your browser reads, so the picture looks the same. Any quality already lost in the original file cannot come back.
+- Q: Are my images uploaded anywhere? A: No. Conversion happens in your browser with Canvas on your own device, so personal photos and documents never leave your phone or computer.
+
+### Color Picker from Image Online Free — HEX RGB HSL
+URL: https://iwanttool.com/color-picker-from-image/
+Pick a color from any image online free. Upload a photo or screenshot, tap a point, and copy the exact HEX, RGB and HSL codes. No sign-up, no upload.
+- Q: How do I pick a color from an image online? A: Upload the image above, then tap or click the exact point whose color you want. The HEX, RGB and HSL codes appear instantly and can be copied with one tap.
+- Q: Why does the picked color differ slightly from what I see? A: Photos, especially JPGs, vary pixel by pixel because of compression, light and shadow. Tap a flat, evenly lit area, and compare a few points to find the main color.
+- Q: Is my image uploaded to a server? A: No. The image is drawn and read in your browser on your own device, so nothing is sent anywhere. You can also pick colors without an image on our Color Picker page.
+
+### HEIC to JPG Converter Online — Free, No Upload
+URL: https://iwanttool.com/heic-to-jpg/
+Convert HEIC to JPG online free in your browser. iPhone HEIC photos to JPG with quality control, multiple files, no upload and no sign-up.
+- Q: Is this HEIC to JPG converter free? A: Yes, completely. There is no sign-up, no watermark and no limit on the number of photos. The conversion runs in your browser, so it costs us nothing to serve, and we do not charge you for it.
+- Q: Are my photos uploaded to a server? A: No. Your photos stay on your device the whole time. The only download is the small converter library, fetched when you press Convert; after that, decoding and saving happen locally. That is why the counter on this page reads 0 KB sent.
+- Q: Why did one of my photos fail to convert? A: Some HEIC variants — certain Live Photos, depth images, 10-bit files or photos from other brands' HEIF cameras — cannot be decoded by the browser library, and a corrupted file will also fail. Try that photo alone, or on your iPhone open it in Photos, share or export it again, and convert the fresh copy.
+- Q: Will converting to JPG reduce photo quality? A: A little, because JPG discards some detail to save space. At quality 90 the difference is hard to see even zoomed in. Keep your original HEIC files as the master copies, and treat the JPG as the shareable version.
+- Q: Can I convert many HEIC photos at once? A: Yes, select as many as you like and they convert one after another, each with its own download button. On a phone, very large batches can be slow or run low on memory, so converting five to ten at a time is safer.
+- Q: What is the difference between HEIC and HEIF? A: HEIF is the container format, and HEIC is the common version of it that uses HEVC compression — the one iPhones produce. This tool accepts both .heic and .heif files, though a .heif made with a different codec may not decode.
+
+### Add Page Numbers to PDF Online Free — Number PDF Pages
+URL: https://iwanttool.com/add-page-numbers-to-pdf/
+Add page numbers to a PDF online free, in your browser with no upload. Choose position, format and starting number. Works on scanned PDFs too.
+- Q: Is it free to add page numbers to a PDF here? A: Yes, completely free, with no sign-up and no watermark added by us. You can number as many PDFs as you like. The only number on your pages is the page number you asked for.
+- Q: Does my PDF get uploaded to a server? A: No. The PDF is opened, numbered and saved again inside your browser, on your own phone or computer. That is why the panel shows 0 KB sent to a server, and why private documents are safe to use here.
+- Q: Can I start numbering from a number other than 1? A: Yes. Type any starting number, for example 5 if this file is the second chapter of a report, and the following pages continue 6, 7, 8 and so on. The “of total” format adjusts its total to match.
+- Q: Does it work on scanned PDFs? A: Yes. The number is drawn on top of each page, so it does not matter whether the page contains real text or only a scanned image. Scanned assignments, certificates and book pages all get numbered the same way.
+- Q: Why did my PDF fail to open? A: The usual reasons are that the PDF is password-protected or the file is damaged or incomplete, for example a download that stopped halfway. Remove the password first if there is one, or download the file again and retry.
+- Q: Can I remove the numbers later? A: Not with this tool — the numbers become part of the new PDF. That is why you should keep your original file unchanged as a backup, and always number a copy, so you can redo it with different settings anytime.
+
+### Watermark PDF Online Free — Add Text Watermark to PDF
+URL: https://iwanttool.com/watermark-pdf/
+Add a text watermark to a PDF online free, in your browser with no upload. Set text, size, opacity, angle and colour on every page.
+- Q: Is it free to watermark a PDF here? A: Yes, completely free, with no sign-up. We do not add our own logo or watermark — the only mark on your pages is the text you typed, in the colour and opacity you chose.
+- Q: Does my PDF get uploaded to a server? A: No. The PDF is opened, watermarked and saved again inside your browser, on your own phone or computer. That is why the panel shows 0 KB sent to a server, and why confidential documents are safe to use here.
+- Q: Can the watermark text be in Bangla or another language? A: Not yet. The standard PDF font this tool uses can only draw English letters, numbers and basic punctuation, so Bangla, Hindi and other Unicode text would come out broken. The tool warns you before processing; please use English words like DRAFT or your name in English letters.
+- Q: Does a watermark stop people copying my PDF? A: No. A watermark is a visible label that discourages casual copying and shows ownership, but anyone with a PDF editor can remove or cover it. For truly secret documents, do not rely on a watermark alone.
+- Q: Why did my PDF fail to open? A: The usual reasons are that the PDF is password-protected or the file is damaged or incomplete, for example a download that stopped halfway. Remove the password first if there is one, or download the file again and retry.
+- Q: Can I remove the watermark later? A: Not with this tool — the watermark becomes part of the new PDF. Keep your original clean file as a backup, and always watermark a copy, so you can redo it with different text or settings anytime.
+
+### GPA Calculator Online — 4.0 Scale Grade Point Average
+URL: https://iwanttool.com/gpa-calculator/
+Calculate GPA on the 4.0 scale from subjects, credits and grades or percentage marks. Free GPA and CGPA calculator in your browser, no sign-up.
+- Q: What GPA do I need for a scholarship or admission? A: It depends on the institution and programme; many competitive scholarships ask for 3.50 or above on a 4.0 scale, and some ask 3.75. Always read the circular, because it may also require a minimum in each semester or in a specific subject. Use this calculator to see where you stand before applying.
+- Q: How do I calculate CGPA from semester GPAs? A: Multiply each semester GPA by that semester's total credits to recover its quality points, add the points and credits of all semesters, then divide once. Averaging the GPAs directly is only correct when every semester has exactly the same number of credits.
+- Q: Does an F grade count in GPA? A: Yes, in most systems an F adds zero quality points but its credits still count, which lowers the GPA. If you retake the subject, some institutions replace the old grade and some average both attempts, so check your academic rules before estimating.
+- Q: Can I enter percentage marks instead of grades? A: Yes. Leave the grade empty and type the percentage; it is converted using common bands, such as 93 or above for an A and 83–86 for a B. Because bands differ between institutions, a letter grade from your result sheet is always more accurate.
+- Q: Why is my GPA different from my transcript? A: Usually because your institution uses different grade points or percentage bands, rounds differently, or excludes some courses such as non-credit or repeated subjects. Compare the scale on your transcript legend with the scale described above to find the difference.
+- Q: Are my grades stored anywhere? A: No. The calculation happens in your browser on your phone or computer, and nothing is uploaded or saved on a server. There is no sign-up, so your subjects and grades are never linked to an account.
+
+### Date Calculator Online — Days Between Dates, Add Days
+URL: https://iwanttool.com/date-calculator/
+Calculate days between two dates or add and subtract days, weeks, months and years. Free date calculator with working days, in your browser.
+- Q: How many days are there between two dates? A: Pick the start and end dates in difference mode and press Calculate. The total counts whole days from start to end, so the same date twice gives 0. Add one if you need to count both the first and last day.
+- Q: How do I add 90 days to a date? A: Choose the add mode, pick the start date, enter 90, select days and keep the direction as add. The result shows the landing date and its weekday, which is useful for visa validity and notice periods.
+- Q: What is 31 January plus one month? A: 28 February in a normal year and 29 February in a leap year, because February has no 31st day. This calculator clamps to the last day of the target month, the most common convention.
+- Q: Does the working-day count include weekends? A: No. Working days counts Monday to Friday only, after the start date up to and including the end date. Public holidays are not removed, so subtract your local holidays separately for office deadlines.
+- Q: Can I subtract days, weeks or months from a date? A: Yes. In add mode choose subtract as the direction. Month subtraction uses the same month-end clamping, so 31 March minus one month lands on the last day of February.
+- Q: Are the dates I enter stored anywhere? A: No. The calculation happens in your browser on your phone or computer, and nothing is uploaded or saved on a server. There is no sign-up, so your dates are never linked to an account.
+
+### Favicon Generator Online — PNG Icons from Image or Text
+URL: https://iwanttool.com/favicon-generator/
+Create a favicon online free: upload an image or use 1–2 letters and download 16, 32, 48, 180, 192 and 512 px PNG icons with HTML code.
+- Q: What size favicon do I need? A: For a normal website, 16×16 and 32×32 cover browser tabs, 180×180 covers Apple home screens, and 192×192 plus 512×512 cover Android and installable web apps. This generator makes all of those, plus 48×48, so you can simply upload the set.
+- Q: Should a favicon be PNG or ICO? A: PNG works in every modern browser, phone and Google search result, and it is what this tool produces. The older .ico format is only needed for legacy software; if a specific old system demands favicon.ico, you will need a separate converter for that one file.
+- Q: Why does my favicon look blurry or unreadable? A: Usually the source is too small or too detailed. Start from an image at least 512×512 pixels, use one bold shape instead of a photo or thin text, and judge it at the 16 pixel preview — that tiny size is where weak icons give themselves away.
+- Q: How do I add a favicon in WordPress or Blogger? A: In WordPress, open Customize, then Site Identity, and upload the 512×512 PNG as the site icon. In Blogger, use Settings, then Favicon, with a square image. On a hand-built site, upload the files and paste the HTML code from this page into your head section.
+- Q: Can my favicon have a transparent background? A: Yes, in image mode: if you upload a PNG with transparency, the generated PNGs keep it. Letter mode always uses a solid background color, which is usually safer because a transparent icon can vanish against a matching browser theme.
+- Q: Is my uploaded logo stored anywhere? A: No. The icon is drawn on a canvas inside your browser and the downloads are created on your device. Nothing is uploaded or saved on a server, and there is no account to link it to.
+
+### Free PDF Tools Online — Compress, Merge, Split & Convert
+URL: https://iwanttool.com/pdf-tools/
+Free PDF tools in your browser: compress PDF to exact KB, merge, split, JPG to PDF, PDF to JPG, rotate, page numbers, watermark, PDF to Word and Word to PDF. No sign-up, no upload.
+- Q: Are these PDF tools really free? A: Yes. Every tool on this page is free to use with no sign-up, no daily limit set by us, and no watermark added to your output. If a tool ever saves you time, the rating box on the page lets you tell us how it went.
+- Q: Are my PDF files uploaded to a server? A: No. Processing happens in your browser on your own device, and the privacy counter shows 0 KB sent. Tool libraries may download once from the internet, but your documents never leave the phone or computer.
+- Q: How do I compress a PDF to exactly 100 KB for a form? A: Open PDF Compress, add the file and set 100 KB as the target; aiming a little below, such as 95 KB, leaves a safety margin. Text PDFs usually reach the target cleanly. Scanned PDFs may not, so check readability and re-scan in greyscale if the result looks blurry.
+- Q: Can I merge photos and PDFs into one file? A: Yes, in two steps. Turn the photos into a PDF with JPG to PDF, then use Merge PDF to join that file with your existing PDFs in the order you want. Compress the merged file last if the form has a size limit.
+- Q: What if my PDF is password protected? A: You need the correct password to open it; browser tools cannot bypass protection or recover a forgotten password. If the password is yours, open the file in a PDF reader, save an unprotected copy, and then use the tools here on that copy.
+- Q: Do the PDF tools work on a phone? A: Yes, they are built for phone browsers first, since most form uploads happen from a phone. Very large files can still be slow on low-memory devices, so split a huge PDF into parts if the browser struggles.
+
+### Free Image Tools Online — Compress, Resize, Crop & Convert
+URL: https://iwanttool.com/image-tools/
+Free image tools in your browser: compress photo to exact KB, resize, crop, convert JPG PNG WebP, HEIC to JPG, color picker, image to text (OCR) and favicon generator. No sign-up.
+- Q: Are these image tools really free? A: Yes. Every tool here is free with no sign-up, no daily limit set by us, and no watermark on your downloaded image. The rating box on each page lets you tell us how the tool worked for you.
+- Q: Are my photos uploaded to a server? A: No. Editing happens in your browser on your own device and the privacy counter shows 0 KB sent. Tool libraries may download once from the internet, but your photos never leave the phone or computer.
+- Q: How do I make a photo exactly 20 KB or 50 KB for a form? A: Open Image Compress, add the photo and set your KB target, aiming slightly below the limit for safety. If the form also gives pixel dimensions, resize to those pixels first, then compress — the right pixel size makes the KB target much easier to hit cleanly.
+- Q: JPG, PNG or WebP — which format should I use? A: Use JPG for photos and almost all forms, PNG when you need transparency or crisp text and logos, and WebP for websites where smaller files matter. The Image Converter switches between them, and the direct converter links above cover each pair.
+- Q: Why will my iPhone photo not upload to a form? A: iPhones often save HEIC files, which many forms and older systems cannot read. Convert the photo with HEIC to JPG first, then resize and compress the JPG to the form size. The converted file behaves like any normal JPG.
+- Q: Can I edit photos on my phone without an app? A: Yes. These tools are built for phone browsers, so you can crop, resize and compress a form photo on the same phone that took it, with no app install. Very large photos may take a few seconds on low-memory devices.
+
+### Free Online Calculators — Age, EMI, BMI, GPA & More
+URL: https://iwanttool.com/calculator-tools/
+Free online calculators in your browser: age, EMI, BMI, percentage, discount, unit and currency converter, GPA, date, trip cost, compound interest, loan and CGPA. No sign-up.
+- Q: Are these calculators really free? A: Yes. All thirteen calculators are free with no sign-up, no daily limit set by us, and no paywall on results. If one helps you decide, the rating box on its page lets you tell us how it went.
+- Q: Are the numbers I type stored anywhere? A: No. Calculations happen in your browser on your own device and the privacy counter shows 0 KB sent. Nothing you type — income, dates, grades or health numbers — is uploaded or saved on a server.
+- Q: How do I calculate exact age for a job application cut-off date? A: Use the Age Calculator with your date of birth and set the reference date to the cut-off date in the circular, not today. The years, months and days result is what eligibility rules usually compare against the stated age limit.
+- Q: Why is my EMI different from the bank or shop quote? A: Usually because the quote includes fees, insurance, a different interest method, or a down payment that changes the loan amount. Compare the loan amount, annual rate and number of months first; if those match and the EMI still differs, ask for the full repayment schedule in writing.
+- Q: Can I trust BMI and GPA results for official use? A: Treat both as preparation, not proof. BMI is a screening number and cannot judge individual health, while GPA depends on your institution scale and rounding. For admission, scholarship or medical decisions, the official transcript or a clinician decides.
+- Q: Do the calculators work on a phone? A: Yes, they are built for phone browsers first and recalculate instantly as you change inputs, with no app to install. Once the page loads, the maths itself needs no network connection.
+
+### Currency Converter Online — Live Exchange Rates
+URL: https://iwanttool.com/currency-converter/
+Convert BDT, USD, INR, EUR, GBP and 20 currencies with live mid-market exchange rates. Free currency converter, no sign-up, amount stays in your browser.
+- Q: Are these exchange rates live? A: They are fetched from the open.er-api.com feed each time you convert. That feed refreshes about once a day, and the last update time is printed under your result. Rates can move between updates, so treat the figure as a close indication, not a guaranteed dealing rate.
+- Q: Why is my bank rate different from this rate? A: This tool shows the mid-market rate with no margin added. Banks and money changers earn from the spread between buying and selling prices, and many add fixed fees. That is why the rate you are offered is normally a little worse than the mid-market rate shown here.
+- Q: Which currencies are supported? A: Twenty currencies: BDT, USD, INR, EUR, GBP, AED, SAR, PKR, IDR, BRL, MXN, VND, JPY, CNY, AUD, CAD, CHF, SGD, MYR and THB. That covers Bangladesh, India, Pakistan, the Gulf, Southeast Asia, Europe, Japan, China, Australia, Canada, Brazil and Mexico.
+- Q: Is my amount sent to a server? A: No. Only the list of exchange rates is downloaded from open.er-api.com; your amount is never included in that request. The multiplication happens in your browser, and there is no sign-up, so conversions are not linked to any account.
+- Q: What if the rates fail to load? A: You will see an honest error message and no result. We never fall back to an old or invented rate, because a wrong rate is worse than none. Check your connection and press Convert again; if the feed is down, try again a little later.
+- Q: Can I use this rate for a business invoice? A: You can use it as a reference when quoting, but write the agreed rate or the rate date into the invoice itself. For tax, accounting or legal documents, use the official rate your bank or central bank publishes for that date instead of an indicative converter rate.
+
+### Trip Cost Calculator — Fuel Cost & Cost Per Person
+URL: https://iwanttool.com/trip-cost-calculator/
+Estimate trip fuel cost from distance, mileage and fuel price, add tolls, and split the total cost per person. Free trip and fuel cost calculator, no sign-up.
+- Q: How much fuel will a 300 km trip use? A: It depends on mileage. At 15 km per litre, 300 km needs exactly 20 litres. At 10 km per litre it needs 30 litres, and a bike doing 45 km per litre needs under 7 litres. Enter your own mileage to get your figure.
+- Q: Should I include the return journey? A: Yes, if you want the full cost. Either double the distance before entering it, or calculate one way and multiply the total by two. Remember tolls are often charged in both directions, so include them for the whole journey too.
+- Q: What counts as tolls and other costs? A: Bridge and highway tolls, parking, ferry fares, and anything else the trip itself costs beyond fuel. Food and hotel stays are usually personal, but you can include them if the group is splitting everything equally.
+- Q: Why is my actual fuel use higher than the estimate? A: Traffic, air conditioning, heavy load, hills, low tyre pressure and aggressive acceleration all raise consumption above the mileage figure you entered. Measure your real mileage over a full tank and use that number for closer estimates.
+- Q: Can I use this for a motorcycle or CNG vehicle? A: For a motorcycle, yes — enter its km per litre as usual. For CNG or LPG, the unit is different: if you know km per kg or per cubic metre and the price per that unit, the same maths still works, just read litres as your unit.
+- Q: Is my trip data stored anywhere? A: No. The calculation happens in your browser on your phone or computer. Nothing is uploaded, saved on a server or linked to an account, and there is no sign-up.
+
+### Compound Interest Calculator — Savings Growth & Maturity
+URL: https://iwanttool.com/compound-interest-calculator/
+Calculate compound interest growth with monthly deposits and monthly, quarterly or yearly compounding. See maturity amount, total interest and a year-by-year table. Free, no sign-up.
+- Q: What is compound interest in simple words? A: It is interest on interest. Instead of paying interest only on your original deposit, the bank adds each period's interest to your balance, and the next period's interest is calculated on the new, larger balance. Over years, growth speeds up noticeably.
+- Q: How much will 100,000 grow at 10 percent in 10 years? A: Compounded yearly, about 259,374. Compounded monthly at the same nominal rate, about 270,704. The difference comes from interest being credited and starting to earn its own interest more often.
+- Q: Does a monthly deposit really help that much? A: Yes. Regular deposits add new principal that then compounds for the remaining years. Even a modest monthly amount, kept up for a decade, often contributes more to the final amount than the starting deposit did.
+- Q: Is the projected amount guaranteed? A: No. The calculator assumes a fixed rate and no withdrawals, fees or tax. Real rates change and investments can fall in value. Use the result to compare options and plan, not as a promise of what you will receive.
+- Q: What rate should I enter for a bank savings account? A: Enter the annual rate the bank advertises for that account or fixed deposit. If interest is credited monthly or quarterly, choose that frequency too. If tax is deducted from interest, entering a slightly lower rate gives a more realistic after-tax picture.
+- Q: Are my savings figures stored anywhere? A: No. Everything is calculated in your browser on your own device. Nothing is uploaded or saved on a server, and there is no sign-up, so your figures are never linked to an account.
+
+### Meta Tag Generator — Title, Description, Open Graph & Twitter
+URL: https://iwanttool.com/meta-tag-generator/
+Generate HTML meta tags free: title, description, robots, canonical, Open Graph and Twitter cards with character counters. Copy-ready code, no sign-up.
+- Q: Where do I paste the generated meta tags? A: Paste the whole block inside the head section of your page, before the closing head tag. In WordPress or similar systems, use your SEO plugin's title, description and social fields instead of editing theme files, because updates can overwrite manual changes.
+- Q: How long should my title and meta description be? A: Aim for about 50 to 60 characters for the title and 150 to 160 for the description. Longer text is usually cut off in search results. The counters in this tool warn you as you pass those lengths, but put key words first either way.
+- Q: Does the keywords meta tag help SEO? A: Not on Google, which has ignored it for many years because it was abused for spam. A few smaller search engines may still read it. It is harmless to include a short honest list, but do not expect it to improve your ranking.
+- Q: What size should my Open Graph image be? A: About 1200 by 630 pixels is a safe wide size for Facebook, LinkedIn and X large cards. Keep important text away from the edges, use a JPG or PNG, and make sure the image URL opens publicly without a login.
+- Q: What does the robots meta tag do? A: It gives instructions to crawlers for this one page: index or noindex controls whether it may appear in search results, and follow or nofollow controls whether links on it should be followed. It works only if crawlers can fetch the page.
+- Q: Is anything I type uploaded or stored? A: No. The code is generated in your browser on your phone or computer. Nothing is uploaded, saved on a server or linked to an account, and there is no sign-up.
+
+### Robots.txt Generator — Allow, Disallow, Sitemap Rules
+URL: https://iwanttool.com/robots-txt-generator/
+Create a valid robots.txt free: user-agent, Allow and Disallow paths, crawl-delay and sitemap line. Copy or download the file, no sign-up.
+- Q: Where do I upload the robots.txt file? A: Upload it to the root folder of your domain so it opens at yoursite.com/robots.txt. A copy inside a subfolder is ignored. Each subdomain and each protocol version needs its own file if you want rules there too.
+- Q: Does Disallow hide a page from Google search? A: Not reliably. Disallow stops crawling, but the URL can still appear in results as a link without a description if other pages link to it. To remove a page from the index, allow crawling and add a noindex robots meta tag instead.
+- Q: What does User-agent: * mean? A: The star means the rules below it apply to every crawler that does not have its own named group. Naming a bot, such as Googlebot, lets you give that one crawler different rules from everyone else.
+- Q: Should I block my admin or login pages? A: Blocking them saves crawl effort and keeps them out of results, but it does not protect them. Anyone can still open the login page directly. Real safety comes from strong passwords, updates and server-level access control.
+- Q: Does Google respect Crawl-delay? A: No, Google ignores the Crawl-delay line and offers crawl-rate settings inside Search Console instead. Bing and several other crawlers do respect it, so it can still help a small server that struggles with bot traffic.
+- Q: Is anything I type uploaded or stored? A: No. The file is generated in your browser on your phone or computer. Nothing is uploaded or saved on a server, and there is no sign-up.
+
+### Schema Generator — FAQ, Article & LocalBusiness JSON-LD
+URL: https://iwanttool.com/schema-generator/
+Generate valid JSON-LD schema free for FAQ, Article and LocalBusiness pages. Copy the script block for rich results, no sign-up.
+- Q: Where do I paste the JSON-LD script block? A: Paste it inside the head or body of the exact page whose content it describes. In WordPress, use a code-snippets or SEO plugin field for that page rather than editing theme files, so updates do not erase it.
+- Q: Will FAQ schema guarantee drop-downs in Google? A: No. Since 2023 Google mainly shows FAQ rich results for well-known government and health websites. Correct markup keeps you eligible and helps other engines, but most ordinary sites will not see the drop-down.
+- Q: Can I mark up questions that are not on the page? A: No. Structured data must describe visible content. Hidden or invented FAQs break Google's guidelines and can lead to a manual action removing rich results from your site. Add the questions to the page first, then mark them up.
+- Q: Which date format should an Article use? A: Use year-month-day, for example 2026-12-23, which is the format this tool outputs from the date field. It should be the real publication date, not a future date or a date you refresh just to look new.
+- Q: How do I write opening hours? A: Use two-letter day codes and 24-hour times, such as Mo-Fr 09:00-17:00. Put each separate range on its own line, for example a morning and evening session, or different hours on Saturday.
+- Q: Is anything I type uploaded or stored? A: No. The JSON-LD is built and validated in your browser on your phone or computer. Nothing is uploaded or saved on a server, and there is no sign-up.
+
+### Keyword Density Checker — Keyword & Phrase Frequency
+URL: https://iwanttool.com/keyword-density-checker/
+Check keyword density free: total words, top keywords with percentages and top two-word phrases, with stopword filter. No sign-up, text stays private.
+- Q: What is a good keyword density percentage? A: There is no official good percentage, and Google does not rank by density. As a writing check, a main keyword around 0.5 to 2 percent usually reads naturally. Above that, check whether the text sounds forced or repetitive.
+- Q: Why do words like the and and top the list? A: Because they are stopwords, the glue of English sentences, and they naturally occur most often. Tick the stopword box and they are removed from the ranking so your topic words become visible.
+- Q: Does this checker work for Bangla or Hindi text? A: Word counting, frequencies and phrases work for any language that separates words with spaces. The stopword filter is an English list, so common Bangla or Hindi words will still appear in the ranking.
+- Q: Can high keyword density hurt my page? A: Yes, if it comes from stuffing: repeating a phrase unnaturally to manipulate rankings can trigger spam systems and always makes text worse for readers. Natural repetition of your topic is fine and expected.
+- Q: Why check two-word phrases as well? A: Because people search with phrases, and phrases show the true subject of a page. If your top phrases match the search you want to win, the page is focused; if they look random, the writing has drifted.
+- Q: Is my text uploaded or stored anywhere? A: No. The analysis happens in your browser on your phone or computer. Your text is never uploaded, saved on a server or linked to an account, and there is no sign-up.
+
+### UTM Builder — Campaign URL Generator for Analytics
+URL: https://iwanttool.com/utm-builder/
+Build UTM campaign links free: utm_source, utm_medium, utm_campaign, term and content, correctly encoded for Google Analytics. No sign-up.
+- Q: Which UTM fields are required? A: Source, medium and campaign are the required three; without them analytics cannot file the visit usefully. Term and content are optional extras for paid keywords and for telling two links in one advert apart.
+- Q: Can I use UTM links inside my own website? A: No. Tagging internal links overwrites the original traffic source in analytics and makes reports misleading. UTM parameters are only for links placed outside your site: adverts, social posts, emails, QR codes and partner sites.
+- Q: Do UTM parameters affect SEO or ranking? A: No, they only measure traffic. Search engines treat the tagged address as the same page, especially when a canonical tag points to the clean URL. They neither help nor harm ranking by themselves.
+- Q: Should UTM values be lowercase? A: Yes. Analytics treats Facebook and facebook as different sources, splitting your reports. Use lowercase everywhere, with hyphens or underscores instead of spaces, and keep a short fixed list of mediums.
+- Q: What happens if my URL already has parameters? A: They are kept. The UTM labels are appended correctly after existing parameters, old UTM values are replaced instead of duplicated, and a hash fragment stays at the end of the link.
+- Q: Is anything I type uploaded or stored? A: No. The link is built in your browser on your phone or computer. Nothing is uploaded or saved on a server, and there is no sign-up.
+
+### Image to Text — Free OCR Online, English & Bangla
+URL: https://iwanttool.com/image-to-text/
+Extract text from photos, screenshots and scans free with OCR in English or Bangla. Runs in your browser, image not uploaded. Copy or download .txt.
+- Q: Does this OCR tool support Bangla text? A: Yes. Choose Bangla, or English + Bangla for mixed pages. Bangla recognition works on clear printed text but is less accurate than English, so proofread conjunct letters and small print carefully.
+- Q: Is my image uploaded to a server? A: No. The OCR engine downloads to your browser and reads the image on your device. The image itself is not sent to us or stored anywhere, and there is no sign-up.
+- Q: Why is the first run slow? A: The first time, your browser downloads the OCR engine and the language data for the language you chose, which can take a little while on slow connections. Later runs reuse the cached data and start faster.
+- Q: Can it read handwriting or a blurry photo? A: Not reliably. Handwriting usually fails, and blurry, dark or tilted photos produce many wrong letters. Retake the photo straight, sharp and well lit for a much better result.
+- Q: Why are some words wrong or missing? A: Small fonts, low contrast, shadows, decorative lettering and text over photos all confuse OCR. Crop tightly to the text, use the correct language mode, and proofread the output before using it.
+- Q: What can I do with the result? A: Edit it in the box, copy it anywhere, or download it as a .txt file. The text is plain, so it pastes cleanly into Word, Google Docs, messages and forms.
+
+### PDF to Word — Extract PDF Text to Editable .doc
+URL: https://iwanttool.com/pdf-to-word/
+Convert PDF text to an editable Word .doc and .txt free in your browser. Text only: layout and scanned PDFs are not preserved. No sign-up, no upload.
+- Q: Will the Word file look exactly like the PDF? A: No. Only the text is extracted, in reading order with page breaks. Layout, fonts, images, colours and table grids are not preserved, so expect to reformat in Word.
+- Q: Why did my scanned PDF produce no text? A: A scanned PDF contains page images, not stored characters, so there is nothing to extract. Convert pages with PDF to JPG, then read them with our Image to Text OCR tool.
+- Q: Is my PDF uploaded to a server? A: No. The PDF is read inside your browser on your device. Nothing is uploaded or stored by us, and there is no sign-up or page limit from a server.
+- Q: What is the difference between the .doc and .txt downloads? A: The .doc opens in Word, Google Docs and LibreOffice with page breaks between pages. The .txt is plain text with no formatting, best for notes, messages and maximum compatibility.
+- Q: Why are table numbers or columns jumbled? A: Extraction follows character positions, so tables become lines of text and multi-column pages can mix lines. Realign tables by hand in Word, or keep the original PDF for exact figures.
+- Q: Can I convert a password-protected PDF? A: No. If the PDF needs a password to open, remove the protection first with the tool or person who set it. This converter cannot unlock protected files.
+
+### Word to PDF — Convert DOCX to PDF Free Online
+URL: https://iwanttool.com/word-to-pdf/
+Convert a .docx Word document to PDF free in your browser: preview headings, lists and tables, then Save as PDF from the print dialog. No upload.
+- Q: Where is the PDF actually created? A: In your browser print dialog. After the preview, press Print / Save as PDF and choose Save as PDF as the destination; the browser then writes the PDF file to your device.
+- Q: Why does my old .doc file not work? A: The pre-2007 .doc binary format cannot be read reliably in a browser. Open it in Word, Google Docs or LibreOffice, save a .docx copy, and upload that instead.
+- Q: Is my document uploaded to a server? A: No. The .docx is read and rendered inside your browser, and the PDF is produced by your browser print engine. Nothing is uploaded or stored by us, and there is no sign-up.
+- Q: Will the PDF look exactly like the Word file? A: Close and clean, but not identical. Headings, emphasis, lists and tables carry over, while exact margins, missing fonts, text boxes, headers and page breaks are simplified by the browser.
+- Q: Why do date and page address appear on my PDF? A: That is the browser print dialog adding headers and footers. Open More settings in the dialog and untick Headers and footers, then save again.
+- Q: Can I convert a password-protected document? A: No. Remove the password in Word first, then upload the unprotected .docx. This tool cannot unlock protected or corrupted documents.
+
+### WhatsApp Link Generator — wa.me Click-to-Chat Link
+URL: https://iwanttool.com/whatsapp-link-generator/
+Create a free wa.me WhatsApp link with country code and pre-filled message, copy it or show its QR code. No sign-up, works in your browser.
+- Q: Do I need to save the number in contacts first? A: No. That is the point of a wa.me link: tapping it opens a chat with the number directly, without saving it in contacts first, on both phones and computers.
+- Q: Why does my link show an error page? A: Usually the country code is missing, a digit is wrong, or that number has no WhatsApp account. Check the full international format, for example 8801XXXXXXXXX for Bangladesh, then test again.
+- Q: Is the pre-filled message sent automatically? A: No. The message only appears typed in the customer's message box. They can edit or delete it and must press send themselves. Nothing is sent without their tap.
+- Q: Can I use one link for many products? A: Yes, but separate links work better: give each product or advert its own pre-filled message, so every enquiry arrives with its context already written.
+- Q: Does the link or QR code expire? A: No. A wa.me link and its QR code are static and keep working as long as the number stays on WhatsApp. There is no subscription and nothing to renew.
+- Q: Is my number uploaded or stored? A: No. The link and QR code are built in your browser on your phone or computer. Nothing is uploaded or saved on a server, and there is no sign-up.
+
+### Barcode Generator — EAN13, UPC, CODE128 & CODE39
+URL: https://iwanttool.com/barcode-generator/
+Generate printable barcodes free: CODE128, EAN13, UPC and CODE39 with check-digit validation. Download PNG or SVG. No sign-up.
+- Q: Why does my EAN13 show an error? A: EAN13 needs exactly 12 digits, with the check digit added for you, or 13 digits whose check digit is correct. Letters, spaces inside the number, or a wrong last digit are rejected.
+- Q: Can I invent a barcode number for my product? A: For internal labels yes, but shops, marketplaces and export buyers normally require GS1-issued numbers. An invented EAN13 can collide with another company's product or be rejected.
+- Q: PNG or SVG: which should I download? A: SVG stays perfectly sharp at any print size, so choose it for labels. PNG is easier for documents, posters and chat apps. Both contain the same barcode.
+- Q: Why will my printed barcode not scan? A: Usually it was stretched sideways, printed too small or blurry, or the white quiet-zone margins were cropped. Reprint from the SVG at a larger size and test-scan one copy.
+- Q: What is the difference between barcode and QR code? A: A barcode stores a short number or text for scanners and tills. A QR code stores more, like a link, and phone cameras read it easily. Shops often use both.
+- Q: Is my product number uploaded or stored? A: No. The barcode is drawn in your browser on your phone or computer. Nothing is uploaded or saved on a server, and there is no sign-up.
+
+### Loan Calculator — Monthly Payment, Total Interest & Balance
+URL: https://iwanttool.com/loan-calculator/
+Calculate loan monthly payment, total interest and total repayment with a year-by-year amortisation summary. Free, no sign-up, in your browser.
+- Q: What is the difference between this and an EMI calculator? A: Same maths, different focus: the monthly payment here is the EMI. This page adds total interest, total repayment and a year-by-year balance summary for comparing whole offers.
+- Q: Why is most of my first payment interest? A: Interest is charged on the remaining balance, which is largest at the start. As the balance falls, the interest part shrinks and more of each fixed payment clears principal.
+- Q: Does a longer term save money? A: No. A longer term lowers the monthly payment but you pay interest for more months, so total interest rises. Compare total repayment, not only the monthly figure.
+- Q: Are bank fees and insurance included? A: No. Only principal and interest are calculated. Processing fees, insurance, penalties and floating-rate changes are extra, so ask the lender for the full fee list.
+- Q: What if the interest rate is 0%? A: Then the monthly payment is simply the loan amount divided by the number of months, total interest is zero, and the balance falls in equal steps.
+- Q: Is my loan information uploaded or stored? A: No. The calculation runs in your browser on your phone or computer. Nothing is uploaded or saved on a server, and there is no sign-up.
+
+### Text to Speech — Free Online Voice Reader
+URL: https://iwanttool.com/text-to-speech/
+Read any text aloud free with your browser's built-in voices. Choose voice, speed and pitch, then play, pause or stop. No sign-up, nothing uploaded.
+- Q: Is this text to speech tool really free? A: Yes. It uses voices already on your device, so there is nothing to charge for, no sign-up and no daily limit from us. Your text is never uploaded to a server.
+- Q: Why is there no Bengali voice in my list? A: Voices come from your device and browser, and not every device ships with a Bengali voice. Install a Bengali text-to-speech voice in your phone or computer settings, then reload this page and it should appear.
+- Q: Can I download the speech as an MP3 file? A: No. The browser speaks the text live and does not give this page an audio file to save. For a downloadable voice file you would need a dedicated text-to-speech service or app.
+- Q: Why does long text stop in the middle? A: Some browsers cut off very long utterances. This tool splits text into smaller chunks to reduce that, but on some devices a long passage can still pause; playing it in halves is the reliable fix.
+- Q: Which browser gives the best voices? A: It varies by device. Chrome and Edge usually offer the widest choice, including some natural-sounding online voices, while Safari uses the voices installed on your Apple device. Try the list on your own device to compare.
+- Q: Is my text private? A: Yes. The text stays in your browser and is spoken by your device. Nothing is uploaded, stored or shared, which makes it safe for drafts, notes and personal documents.
+
+### Lorem Ipsum Generator — Dummy Placeholder Text
+URL: https://iwanttool.com/lorem-ipsum-generator/
+Generate Lorem Ipsum dummy text free: paragraphs, sentences or words, classic opening, optional HTML tags, one-click copy. No sign-up.
+- Q: What does Lorem Ipsum actually mean? A: Almost nothing. It is scrambled Latin based on a passage by Cicero, shuffled by a 1500s typesetter. A few fragments resemble real Latin words, but the text as a whole has no meaning, which is exactly why it works as placeholder.
+- Q: How much dummy text should I generate? A: Match the real content you expect: a few paragraphs for an article body, two or three sentences for a card, and an exact word count for titles or labels. Slightly more than you expect is safer, because it reveals overflow early.
+- Q: What does the HTML tags option do? A: It wraps each paragraph in HTML paragraph tags so you can paste the result directly into a web page or CMS code view. Leave it off for design tools and documents that want plain text.
+- Q: Can I use Lorem Ipsum on my live website? A: Only as a temporary placeholder while building. Publishing it live makes the site look unfinished to visitors and search engines, so always replace it with real content before launch.
+- Q: Is the generated text different every time? A: Yes. Sentences and paragraphs are assembled randomly from a Latin word bank each time you press Generate, so lengths and wording vary like real prose. The classic opening stays fixed only if you tick that option.
+- Q: Is anything uploaded or stored? A: No. The dummy text is generated in your browser on your phone or computer. Nothing is uploaded or saved on a server, and there is no sign-up.
+
+### Hash Generator — MD5, SHA-1, SHA-256, SHA-512
+URL: https://iwanttool.com/hash-generator/
+Generate MD5, SHA-1, SHA-256, SHA-384 and SHA-512 hashes of text or files free in your browser. Nothing uploaded, no sign-up.
+- Q: Can a hash be reversed to get the original text? A: No. Hashing is one-way by design; there is no key and no reverse calculation. The only attack is guessing inputs and hashing them until one matches, which is why short or common inputs like passwords need special slow algorithms.
+- Q: Why do MD5 and SHA-1 still appear if they are broken? A: They are fast and deeply built into older systems, and for non-security jobs like duplicate detection a collision does not matter much. For signatures, certificates or anything an attacker might fake, use SHA-256 or stronger.
+- Q: Is my file uploaded when I hash it? A: No. The file is read and hashed entirely in your browser on your device. Nothing is uploaded or stored, so private documents are safe to check here.
+- Q: Why did my hash change when the text looks the same? A: Hashes are sensitive to every byte: an extra space, a trailing newline, or a different character encoding produces a completely different fingerprint. Check for invisible spaces at the start or end of your text.
+- Q: Which hash should I use for storing passwords? A: None of these on their own. Password storage needs a slow, salted algorithm such as bcrypt, scrypt or Argon2. A fast MD5 or SHA hash lets attackers test huge numbers of guesses quickly.
+- Q: How do I verify a downloaded file with this tool? A: Choose the file above, wait for its hashes, then compare the SHA-256 value with the one the publisher printed. An exact match means the file is intact; any difference means do not trust it.
+
+### UUID Generator — Random Version 4 UUIDs in Bulk
+URL: https://iwanttool.com/uuid-generator/
+Generate version 4 UUIDs free in your browser: 1 to 100 at once, uppercase or braces, copy all or download a .txt file. No sign-up, nothing uploaded.
+- Q: What does version 4 mean? A: It means the UUID is generated randomly. The third group starts with the digit 4, and 122 of the 128 bits are random, which is why two version 4 UUIDs almost never match even when created on different machines at the same moment.
+- Q: Can two generated UUIDs ever be the same? A: In theory yes, in practice almost never. You would need around 2.7 quintillion generated UUIDs before the chance of one collision reaches 50 percent. No normal application comes anywhere near that number, but a database unique constraint is still good practice.
+- Q: Is a UUID the same as a GUID? A: Yes. GUID is Microsoft's name for the same 128-bit identifier format, common in Windows, .NET and SQL Server. A GUID generated there and a UUID generated here follow the same layout and can be used interchangeably.
+- Q: Can I use a UUID as a password or secret key? A: Please do not. Although a version 4 UUID is hard to guess, identifiers are routinely logged, shared and shown in URLs, so they are not treated as secrets. Use a proper password or token generator for anything that protects an account.
+- Q: Why would I need uppercase or curly braces? A: Some systems display or compare UUIDs in uppercase, and Windows registry or COM tools wrap them in braces. The value is identical either way; these options simply match the format your system expects so you do not have to edit by hand.
+- Q: Is anything uploaded or stored? A: No. UUIDs are generated inside your browser using crypto.randomUUID. Nothing is uploaded, saved on a server or tracked, and there is no sign-up. Closing the page discards the values unless you copy or download them.
+
+### CGPA Calculator — Cumulative GPA from Semester Results
+URL: https://iwanttool.com/cgpa-calculator/
+Calculate CGPA from semester GPAs and credits: credit-weighted cumulative average, total credits and approximate percentage. Free, no sign-up.
+- Q: What is the difference between GPA and CGPA? A: GPA covers one semester, calculated from that term's subjects and their credits. CGPA covers all finished semesters together, weighting each semester GPA by the credits completed in it. Degree class, scholarships and probation usually depend on the CGPA.
+- Q: What formula does this calculator use? A: CGPA = Σ(GPA × credit) ÷ Σcredit. Each semester GPA is multiplied by that semester's credits, the products are added, and the total is divided by total credits. It is a credit-weighted average, not a simple average of the GPAs.
+- Q: What if I do not know each semester's credits? A: Check your result sheet or transcript first; credits are usually printed there. If every semester carried the same credits, entering the same number in each row gives the correct simple average. If credits differed and you guess, the result is only approximate.
+- Q: Is the percentage conversion official? A: No. The percentage shown is an estimate, CGPA ÷ 4 × 100, and conversion rules vary by institution and employer. For applications, scholarships or jobs, always use the formula your university or the receiving organisation specifies.
+- Q: My university uses a 10-point scale. Does this work? A: Yes, as long as every row uses the same scale. Enter your 10-point semester GPAs and credits and the weighted CGPA comes out on that same 10-point scale. The approximate percentage is only shown for results on a 4.00 scale, since its formula assumes one.
+- Q: Is anything I enter uploaded or stored? A: No. The calculation happens in your browser on your phone or computer. Your grades are not uploaded, saved on a server or shared, and there is no sign-up.
+
+### Form Photo & Signature Sizes by Country — Bangladesh, India, Indonesia
+URL: https://iwanttool.com/guides/form-photo-sizes/
+Teletalk, BCS, IBPS, PAN and CPNS photo and signature sizes in one table: pixels, KB limits and sources, with free tools to resize and compress to exact size.
+- Q: Why was my photo rejected even though it looks clear? A: Most rejections are about measurements, not looks: wrong pixel size, file above the maximum KB, file below a stated minimum, wrong format, or a background or colour rule such as no sunglasses or no black-and-white photo for BCS. Check pixels, KB, format and background against the official notice, then crop first and resize again.
+- Q: Should I crop first or resize first? A: Crop first, then resize. Cropping sets the correct shape, such as square for Bangladesh or the 4×6cm ratio for CPNS, and resizing then sets the exact pixels. Resizing first can stretch the face or signature, and cropping afterwards changes the dimensions you just set, so the final file may no longer match the requirement.
+- Q: My file is below the minimum KB. What should I do? A: Do not stretch the image. Go back to the original, resize to the required pixels, and save the JPG at a higher quality so the file carries more data. If it is still below the minimum, such as the IBPS minimum, add padding. Check the KB after every save and keep a backup copy.
+- Q: How should I prepare my signature? A: Sign on plain white paper with black ink in your normal handwriting, then scan or photograph it straight from above in even light. Crop closely around the signature, resize to the required pixels, and check the KB. For IBPS, do not sign in capital letters. Keep the same signature style for later verification.
+- Q: The guide and the official notice show different sizes. Which one should I follow? A: Always follow the official notice, circular or notification for your exact application. This guide collects published requirements to help you prepare, but agencies can change sizes, backgrounds and file limits, and CPNS limits in particular depend on the instansi. The official document is the one your application is judged against.
+- Q: Can I reuse the same photo file for every application? A: Usually not without changes. A square Bangladesh photo, an IBPS photo and a red-background CPNS photo have different shapes, backgrounds and KB limits, and a BCS photo must be from the last 3 months. Keep one clear original, then crop, resize and compress a separate copy for each application, with a clear file name and a backup.
+
+### Audio Converter Online — M4A to MP3, WAV to MP3 Free
+URL: https://iwanttool.com/audio-converter/
+Convert M4A to MP3 online free in your browser. M4A, WAV, AAC, FLAC and OGG to MP3 or WAV, bitrate choice, no upload and no sign-up.
+- Q: Is this M4A to MP3 converter free? A: Yes, completely. There is no sign-up, no watermark and no limit on the number of files. The conversion runs in your browser, so it costs us nothing to serve, and we do not charge you for it.
+- Q: Are my audio files uploaded to a server? A: No. Your audio stays on your device the whole time. The only download is the small MP3 encoder library, fetched when you press Convert; decoding and encoding happen locally. That is why the counter on this page reads 0 KB sent.
+- Q: Which formats can I convert? A: Input can be M4A, MP3, WAV, OGG, AAC, FLAC or WebM, depending on what your browser can decode — Chrome and Edge handle the most. Output is MP3 or WAV, plus OGG (Opus) in browsers that can record it, such as Firefox.
+- Q: Which MP3 bitrate should I choose? A: 128 kbps is clear for voice and lectures and keeps files small. 192 kbps is a good all-round choice for music. 320 kbps is the maximum MP3 quality, but it only helps if your original recording was high quality; it cannot restore detail that was never there.
+- Q: Why did my file fail to convert? A: Usually the browser cannot decode that particular codec — Safari, for example, is weak with OGG and FLAC — or the file is damaged, or it is so long that the phone runs out of memory. Try this page in Chrome or Edge, and convert very long recordings in shorter pieces.
+- Q: Will converting reduce the quality? A: MP3 and OGG are lossy, so a small amount of detail is discarded; at 192 or 320 kbps most people cannot hear the difference. WAV keeps the full decoded quality but makes much larger files. Keep your original as the master copy either way.
