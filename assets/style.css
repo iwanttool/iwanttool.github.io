@@ -34,7 +34,10 @@ section{padding:30px 0}.sec-head{display:flex;align-items:baseline;gap:14px;flex
 .pills{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0 20px}
 .pill{min-height:44px;padding:9px 17px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font-weight:650}
 .pill.active{background:var(--green);color:#fff;border-color:var(--green)}
-.tool-ic{width:44px;height:44px;border-radius:12px;background:#dcfce7;display:grid;place-items:center;font-size:21px}
+.tool-ic{width:44px;height:44px;border-radius:12px;background:#dcfce7;color:#166534;display:grid;place-items:center;font-size:21px;font-weight:750}
+[data-theme=dark] .tool-ic{background:#1d3a28;color:#86efac;border:1px solid #2c5240}
+[data-theme=dark] .pin{color:#7d968a}[data-theme=dark] .pin.on{color:#f59e0b}
+[data-theme=dark] .drop.drag{background:#1d3a28}
 .pin{position:absolute;top:10px;right:10px;border:0;background:transparent;font-size:20px;cursor:pointer;color:#9db3a6;min-width:44px;min-height:44px}
 .pin.on{color:#f59e0b}.soon{opacity:.72}.tag{font-size:12px;background:var(--muted);padding:3px 9px;border-radius:999px;color:var(--sub)}
 .center{text-align:center;margin-top:24px}
