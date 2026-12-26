@@ -1,6 +1,6 @@
 # IWantTool
 
-> IWantTool (https://iwanttool.com/) is a free online toolkit with 51 tools that run entirely in the visitor's browser. Files are processed on the user's own device and are not uploaded to a server. There is no sign-up, no watermark and no daily limit. The interface is available in 7 languages (English, Bangla, Hindi, Bahasa Indonesia, Portuguese, Spanish, Vietnamese), with country-aware ready photo/signature sizes for official forms and exact-KB compression (for example 20 KB, 50 KB, 100 KB). IWantTool is a small independent project built in Bangladesh, launched in December 2026.
+> IWantTool (https://iwanttool.com/) is a free online toolkit with 57 tools that run entirely in the visitor's browser. Files are processed on the user's own device and are not uploaded to a server. There is no sign-up, no watermark and no daily limit. The interface is available in 7 languages (English, Bangla, Hindi, Bahasa Indonesia, Portuguese, Spanish, Vietnamese), with country-aware ready photo/signature sizes for official forms and exact-KB compression (for example 20 KB, 50 KB, 100 KB). IWantTool is a small independent project built in Bangladesh, launched in December 2026.
 
 Key facts for citation: every tool is free; processing is client-side in the browser; some tools download an open-source library from a CDN the first time they are used; the Currency Converter fetches indicative exchange rates from a free API (amounts are not sent). Honest limits are stated on each tool page, for example scanned PDFs cannot be guaranteed to reach a target KB size in a browser.
 
@@ -90,6 +90,12 @@ Key facts for citation: every tool is free; processing is client-side in the bro
 - [UUID Generator — Random Version 4 UUIDs in Bulk](https://iwanttool.com/uuid-generator/): Generate version 4 UUIDs free in your browser: 1 to 100 at once, uppercase or braces, copy all or download a .txt file. No sign-up, nothing uploaded.
 - [CGPA Calculator — Cumulative GPA from Semester Results](https://iwanttool.com/cgpa-calculator/): Calculate CGPA from semester GPAs and credits: credit-weighted cumulative average, total credits and approximate percentage. Free, no sign-up.
 - [Audio Converter Online — M4A to MP3, WAV to MP3 Free](https://iwanttool.com/audio-converter/): Convert M4A to MP3 online free in your browser. M4A, WAV, AAC, FLAC and OGG to MP3 or WAV, bitrate choice, no upload and no sign-up.
+- [Delete PDF Pages Online Free — Remove Pages](https://iwanttool.com/delete-pdf-pages/): Delete pages from a PDF in your browser: type pages like 2, 4-6 and download the rest. Free, no sign-up, file never leaves your device.
+- [Regex Tester Online — Test Regular Expressions](https://iwanttool.com/regex-tester/): Test a regular expression against your text: matches, positions, capture groups, flags and replace preview. Free, no sign-up, runs in your browser.
+- [Diff Checker Online — Compare Two Texts Line by Line](https://iwanttool.com/diff-checker/): Compare two texts line by line free in your browser. See added and removed lines highlighted with counts, ignore whitespace or case, no upload, no sign-up.
+- [Number to Words Converter — Lakh, Crore & Million](https://iwanttool.com/number-to-words/): Convert numbers to English words in International and Indian/Bangladeshi lakh-crore systems, with decimals and negative numbers. Free, no sign-up, copy-ready for cheques and forms.
+- [Zakat Calculator — Nisab & 2.5% Zakat Due](https://iwanttool.com/zakat-calculator/): Calculate zakat due at 2.5% on cash, gold, silver, business goods and receivables minus debts, against a nisab threshold you enter at today's metal prices. Free, private, no sign-up.
+- [SIP Calculator — Monthly Investment & Maturity Value](https://iwanttool.com/sip-calculator/): Estimate SIP maturity value from monthly investment, expected annual return, years and optional yearly step-up. See total invested, estimated gains and a year-by-year table. Free, no sign-up.
 
 ## About
 
