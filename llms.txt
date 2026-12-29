@@ -18,6 +18,7 @@ Key facts for citation: every tool is free; processing is client-side in the bro
 - [PAN Card Photo & Signature Size — Protean (NSDL) Guidelines](https://iwanttool.com/guides/india/pan-card-photo-size/): PAN card photo size 3.5x2.5cm, max 20KB and signature 2x4.5cm, max 10KB at 200 DPI. Prepare Protean PAN application images free, ready to upload today.
 - [CPNS Pas Foto Size — Red Background, Max 200KB JPG (SSCASN/BKN)](https://iwanttool.com/guides/indonesia/cpns-photo-size/): CPNS pas foto size: red-background JPG, generally max 200KB, 4x6cm ratio for SSCASN. Check your instansi announcement, then prepare your photo free online.
 - [Form Photo & Signature Sizes by Country — Bangladesh, India, Indonesia](https://iwanttool.com/guides/form-photo-sizes/): Teletalk, BCS, IBPS, PAN and CPNS photo and signature sizes in one table: pixels, KB limits and sources, with free tools to resize and compress to exact size.
+- [ছবি বা সিগনেচার reject হলে কী করবেন](https://iwanttool.com/guides/bangladesh/photo-signature-rejection-fix/): Bangla guide to fixing rejected Teletalk/BCS form photo (300x300, max 100KB) and signature (300x80, max 60KB) uploads.
 
 ## Popular size pages
 
